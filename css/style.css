@@ -58,6 +58,10 @@ h3 {
 
 /* Button Section */
 
+.voltage-button {
+    position: relative;
+}
+
 .primary-btn {
     padding: 14px 24px;
     font-family: "Montserrat", sans-serif;
@@ -67,6 +71,155 @@ h3 {
     border: 1px solid var(--primary-outline-color);
     border-radius: 30px;
 }
+
+
+.voltage-button .primary-btn:hover {
+    cursor: pointer;
+    background: #0F1C53;
+}
+
+
+.voltage-button .primary-btn:hover+svg,
+.voltage-button .primary-btn:hover+svg+.dots {
+    opacity: 1;
+}
+
+
+.voltage-button svg {
+    display: block;
+    position: absolute;
+    top: -0.75em;
+    left: -0.25em;
+    width: calc(100% + 0.5em);
+    height: calc(100% + 1.5em);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s;
+    transition-delay: 0.1s;
+}
+
+
+
+
+.voltage-button svg path {
+    stroke-dasharray: 100;
+    filter: url("#glow");
+}
+
+.voltage-button svg path.line-1 {
+    stroke: #f6de8d;
+    stroke-dashoffset: 0;
+    animation: spark-1 3s linear infinite;
+}
+
+.voltage-button svg path.line-2 {
+    stroke: #6bfeff;
+    stroke-dashoffset: 500;
+    animation: spark-2 3s linear infinite;
+}
+
+.voltage-button .dots {
+    opacity: 0;
+    transition: opacity 0.3s;
+    transition-delay: 0.4s;
+}
+
+.voltage-button .dots .dot {
+    width: 1rem;
+    height: 1rem;
+    background: white;
+    border-radius: 100%;
+    position: absolute;
+    opacity: 0;
+}
+
+.voltage-button .dots .dot-1 {
+    top: 0;
+    left: 20%;
+    animation: fly-up 3s linear infinite;
+}
+
+.voltage-button .dots .dot-2 {
+    top: 0;
+    left: 55%;
+    animation: fly-up 3s linear infinite;
+    animation-delay: 0.5s;
+}
+
+.voltage-button .dots .dot-3 {
+    top: 0;
+    left: 80%;
+    animation: fly-up 3s linear infinite;
+    animation-delay: 1s;
+}
+
+.voltage-button .dots .dot-4 {
+    bottom: 0;
+    left: 30%;
+    animation: fly-down 3s linear infinite;
+    animation-delay: 2.5s;
+}
+
+.voltage-button .dots .dot-5 {
+    bottom: 0;
+    left: 65%;
+    animation: fly-down 3s linear infinite;
+    animation-delay: 1.5s;
+}
+
+@keyframes spark-1 {
+    to {
+        stroke-dashoffset: -1000;
+    }
+}
+
+@keyframes spark-2 {
+    to {
+        stroke-dashoffset: -500;
+    }
+}
+
+@keyframes fly-up {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.2);
+    }
+
+    5% {
+        opacity: 1;
+        transform: translateY(-1.5rem) scale(0.4);
+    }
+
+    10%,
+    100% {
+        opacity: 0;
+        transform: translateY(-3rem) scale(0.2);
+    }
+}
+
+@keyframes fly-down {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.2);
+    }
+
+    5% {
+        opacity: 1;
+        transform: translateY(1.5rem) scale(0.4);
+    }
+
+    10%,
+    100% {
+        opacity: 0;
+        transform: translateY(3rem) scale(0.2);
+    }
+}
+
+
+.voltage-button:first-child {
+    margin-right: 25px;
+}
+
 
 .bnr-btn {
     display: flex;
@@ -80,8 +233,11 @@ h3 {
     font-size: 21px;
     border-radius: 8px;
     font-weight: 600;
-    margin-right: 25px;
     border: 1px solid transparent;
+
+    &:hover {
+        color: var(--primary-color);
+    }
 }
 
 .tertiary-btn {
@@ -261,7 +417,8 @@ h3 {
     }
 }
 
-.nav-link.active {
+.nav-link.active,
+.nav-link:focus {
     color: var(--active-color) !important;
 }
 
@@ -354,13 +511,46 @@ h3 {
 
 .para {
     color: var(--primary-para-color);
-    font-size: 23px;
+    font-size: clamp(1.1rem, 2rem, 2vw);
     font-weight: 600;
     margin-bottom: 69px;
 }
 
 .bnr-img {
-    max-width: 611px;
+    max-width: 566px;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.blob-bg {
+    position: absolute;
+    width: 110%;
+    animation: rotateBlob 6s infinite ease-in-out;
+    z-index: 1;
+}
+
+.ape-img {
+    position: relative;
+    width: 80%;
+    z-index: 2;
+}
+
+
+@keyframes rotateBlob {
+
+    0%,
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    50% {
+        transform: scale(1.05) rotate(2deg);
+    }
 }
 
 .bnr-img>img {
@@ -856,6 +1046,24 @@ h3 {
     .tertiary-btn {
         padding: 16px 40px;
     }
+
+    .voltage-button:first-child {
+        margin: 0;
+    }
+
+    /* Artist Section */
+    .art-profile {
+        left: 55px;
+    }
+
+    .artCard-title {
+        font-size: 24px;
+    }
+
+    .artTitle {
+        font-size: 14px;
+    }
+
 }
 
 @media screen and (max-width: 992px) {
@@ -871,6 +1079,7 @@ h3 {
 
     .bnr-cntn {
         text-align: center;
+        margin: 30px auto 70px;
     }
 
     .para {
@@ -885,18 +1094,11 @@ h3 {
         max-width: 111px;
     }
 
-    .bnr-cntn {
-        margin: 92px auto 70px;
-    }
-
     .bnr-img {
         margin: 0 auto 40px;
     }
 
-    .col {
-        max-width: 100%;
-        flex: none;
-    }
+
 
     .stats-container {
         text-align: center;
