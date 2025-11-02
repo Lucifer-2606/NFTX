@@ -35,11 +35,19 @@ a {
     display: inline-block;
 }
 
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
 body,
 html {
     overflow-x: hidden;
     font-family: "Poppins", sans-serif;
     background-color: var(--primary-bg-color);
+    overscroll-behavior: none;
+    cursor: none;
 }
 
 h1,
@@ -55,6 +63,173 @@ h3 {
     margin: 0;
     padding: 0;
 }
+
+
+
+/* Loading Screen */
+#onload-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom,
+            rgba(0, 4, 255, 0.95) 0%,
+            rgba(0, 0, 0, .95) 100%);
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.onload-hidden {
+    display: none;
+}
+
+.fade-out {
+    opacity: 0;
+}
+
+/* Loading Screen Animation */
+.loader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    cursor: none;
+    scale: 1.5;
+}
+
+.central {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 10em;
+    height: 10em;
+    border-radius: 50%;
+    box-shadow: 0.5em 1em 1em cyan,
+        -0.5em 0.5em 1em lime,
+        0.5em -0.5em 1em white,
+        -0.5em -0.5em 1em yellow;
+}
+
+.external-shadow {
+    width: 10em;
+    height: 10em;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: 0.5em 0.5em 3em cyan,
+        -0.5em 0.5em 3em lime,
+        0.5em -0.5em 3em white,
+        -0.5em -0.5em 3em yellow;
+    z-index: 999;
+    animation: rotate 3s linear infinite;
+    background-color: #212121;
+}
+
+.intern {
+    position: absolute;
+    color: white;
+    z-index: 9999;
+}
+
+.intern::before {
+    content: "100%";
+    animation: percent 2s ease-in-out infinite;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(180deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes percent {
+    0% {
+        content: '0%';
+    }
+
+    25% {
+        content: '25%';
+    }
+
+    33% {
+        content: '33%';
+    }
+
+    42% {
+        content: '42%';
+    }
+
+    51% {
+        content: '51%';
+    }
+
+    67% {
+        content: '67%';
+    }
+
+    74% {
+        content: '74%';
+    }
+
+    75% {
+        content: '75%';
+    }
+
+    86% {
+        content: '86%';
+    }
+
+    95% {
+        content: '95%';
+    }
+
+    98% {
+        content: '98%';
+    }
+
+    99% {
+        content: '99%';
+    }
+}
+
+
+
+
+/* Custom Cursor */
+.cursor {
+    mix-blend-mode: difference;
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+    border: 15px solid rgba(0, 133, 255, 1);
+    transition: all 200ms ease-out;
+    position: fixed;
+    pointer-events: none;
+    left: 0;
+    top: 0;
+    transform: translate(calc(-50% + 15px), -50%);
+    z-index: 999999;
+}
+
+.hover {
+    border: 10px solid rgb(12, 209, 91);
+}
+
+
 
 /* Button Section */
 
@@ -261,7 +436,6 @@ h3 {
 .button-container {
     display: flex;
     justify-content: center;
-    margin: 20px;
 }
 
 .button-3d {
@@ -350,8 +524,9 @@ h3 {
     border-radius: 14px;
     box-shadow: 4px 3px 0 var(--tertiary-card-boxShadow);
     transition: all 0.3s ease;
-    bottom: -84px;
-    left: 157px;
+    top: 110%;
+    left: 40%;
+
 
     &:hover {
         transform: translate(-3px, -3px);
@@ -627,11 +802,10 @@ h3 {
     text-align: center;
 }
 
-.swiper-slide {
+.slider-cntn {
     max-width: 522px;
     background-color: var(--primary-card-color);
-    margin-right: 17px;
-    margin-bottom: 90px;
+    margin: 0 auto 90px;
     padding: 27px 0;
     position: relative;
     border-radius: 15px;
@@ -648,7 +822,7 @@ h3 {
     object-fit: contain;
 }
 
-.swiper {
+.swiper1 {
     padding: 60px 0 160px;
 }
 
@@ -803,9 +977,9 @@ h3 {
 }
 
 .sell-btn {
-    position: relative;
-    inset: 0 !important;
+    position: static;
     text-transform: capitalize;
+    transform: none;
 }
 
 .sell-step {
@@ -827,9 +1001,6 @@ h3 {
     margin-bottom: 69px;
 }
 
-.step-box-btm {
-    margin-bottom: 0;
-}
 
 .step-icon {
     width: 53px;
@@ -865,10 +1036,10 @@ h3 {
 
 .art-card {
     background: var(--primary-card-color);
-    max-width: 376px;
-    padding: 0;
+    max-width: 385px;
     position: relative;
     text-align: center;
+    margin: 0 auto;
 }
 
 .artCard-img {
@@ -888,8 +1059,9 @@ h3 {
 .art-profile {
     max-width: 103px;
     position: absolute;
-    top: 159px;
-    left: 103px;
+    bottom: 45%;
+    right: 50%;
+    transform: translate(50%);
 }
 
 .art-profile>img {
@@ -943,12 +1115,12 @@ h3 {
     background-origin: border-box;
     background-clip: padding-box, border-box;
     max-width: 694px;
-    margin: 0 auto;
-    display: flex;
+    padding: 33px 18px;
+    border-radius: 17px;
 }
 
 .news-img {
-    max-width: 202px;
+    width: 202px;
 }
 
 .news-img>img {
@@ -958,15 +1130,155 @@ h3 {
 }
 
 .title-4 {
-    font-size: 35px;
+    font-size: 30px;
     font-weight: 500;
     color: var(--primary-color);
 }
 
-.news-para {
-    font-size: 16px;
+.news-cntn>p {
+    font-size: 12px;
     color: var(--primary-color);
+    opacity: .5;
+    margin: 20px 0;
 }
+
+.emailInput-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #5e4dcd;
+    max-width: 391px;
+    border-radius: 7px;
+    justify-content: space-between;
+    min-height: 34px;
+}
+
+.input {
+    width: 100%;
+    padding: 0 1rem;
+    color: #fff;
+    font-size: 11px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+
+.button--submit {
+    min-height: 34px;
+    padding: .5em 1em;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    background: var(--secondary-rgba-color);
+    color: #030303;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color .3s ease-in-out;
+}
+
+.button--submit:hover {
+    background-color: #5e5dcd;
+}
+
+.input:focus,
+.input:focus-visible {
+    border-color: #3898EC;
+    outline: none;
+}
+
+
+/* Footer Section */
+.ftr-sec {
+    background: #17171B;
+    padding: 57px 0 140px;
+}
+
+.ftr-logo {
+    max-width: 200px;
+}
+
+.ftr-logo>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ftr-joiningBox {
+    margin: 30px 0;
+
+}
+
+.ftr-cntn>p,
+.ftr-cntn2>p {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--tertiary-txt-color);
+    margin: 30px 0;
+
+}
+
+.ftrSocial-list {
+    max-width: 292px;
+}
+
+.ftr-store {
+    max-width: 361.87px;
+}
+
+.ftr-link {
+    font-size: 39px;
+    color: white;
+    transition: 0.3s linear;
+
+    &:hover {
+        transform: translateY(6px) scale(1.1);
+        color: var(--secondary-color);
+        box-shadow: inset 1px 4px 12px 0px;
+    }
+}
+
+.ftrList-item {
+    margin-right: 30px;
+}
+
+.ftr-invite {
+    font-size: 20px;
+    color: #E2E2E2;
+    transition: 0.3s linear;
+
+    &:hover {
+        color: var(--secondary-card-color);
+        transform: translateY(6px) scale(1.05);
+        cursor: pointer;
+        box-shadow: 2px 5px 12px 0px;
+    }
+}
+
+.play-store {
+    max-width: 174.87px;
+    transition: 0.3s linear;
+
+    &:hover {
+        transform: translateY(6px);
+
+    }
+}
+
+.play-store>img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.play-store:first-child {
+    margin-right: 12px;
+}
+
+
+
+.ftr-item {
+    margin-bottom: 10px;
+}
+
 
 /* Responsive Screen */
 
@@ -1051,18 +1363,26 @@ h3 {
         margin: 0;
     }
 
+
+    /* Auction Section */
+    .actn-hdr,
+    .actn-para {
+        margin: 0 auto 30px;
+        text-align: center;
+    }
+
+
+    /* Sell Section */
+    .sell-cntn {
+        text-align: center;
+        margin: 0 auto 50px;
+        max-width: 100%;
+    }
+
     /* Artist Section */
-    .art-profile {
-        left: 55px;
-    }
 
-    .artCard-title {
-        font-size: 24px;
-    }
 
-    .artTitle {
-        font-size: 14px;
-    }
+
 
 }
 
@@ -1082,9 +1402,7 @@ h3 {
         margin: 30px auto 70px;
     }
 
-    .para {
-        margin-bottom: 30px;
-    }
+
 
     .count {
         font-size: 31px;
@@ -1109,51 +1427,15 @@ h3 {
         margin: 30px auto;
     }
 
-    /* Auction Section */
-    .bid-btn {
-        left: 43px;
-    }
 
-    .actn-hdr {
-        margin: 0 auto;
-        text-align: center;
-    }
-
-    .actn-para {
-        margin: 0 auto;
-        text-align: center;
-    }
-
-    .card-name {
-        top: 9px;
-        right: 10px;
-    }
-
-    .cardSpan-2 {
-        font-size: 18px;
-    }
-
-    .cardSpan-1 {
-        font-size: 13px;
-    }
-
-    .card-price {
-        left: 24px;
-        bottom: 7px;
-        padding: 7px 10px;
-    }
-
-    .price-hdr {
-        margin-right: 20px;
-        font-size: 14px;
-    }
-
-    .price-tag {
-        font-size: 11px;
-    }
 }
 
 @media screen and (max-width: 768px) {
+
+    /* Cursor Section */
+    .cursor {
+        display: none;
+    }
 
     /* Banner Section */
     .primary-btn {
@@ -1178,12 +1460,24 @@ h3 {
 
     /* Auction Section */
 
-    .bid-btn {
-        padding: 8px 20px;
-        font-size: 15px;
-        bottom: -62px;
-        left: 34px;
+    .actn-sec {
+        padding: 50px 0;
     }
+
+    .card-name {
+        top: 10px;
+        right: 17px;
+    }
+
+    .cardSpan-2 {
+        font-size: 21px;
+    }
+
+    .bid-btn {
+        padding: 16px 31px;
+
+    }
+
 
     .card-price {
         left: 11px;
@@ -1191,22 +1485,7 @@ h3 {
         padding: 5px 10px;
     }
 
-    .price-hdr {
-        margin-right: 7px;
-        font-size: 11px;
-    }
 
-    .price-tag {
-        font-size: 9px;
-    }
-
-    .cardSpan-1 {
-        font-size: 9px;
-    }
-
-    .cardSpan-2 {
-        font-size: 13px;
-    }
 
     .button-3d {
         min-width: 6em;
@@ -1225,9 +1504,6 @@ h3 {
         font-size: 56px;
     }
 
-    .swiper {
-        padding: 30px 0 64px;
-    }
 
     /* Adv Section */
     .ad-sec {
@@ -1270,41 +1546,50 @@ h3 {
         padding: 80px 0;
     }
 
-    .sell-cntn {
-        max-width: 100%;
-        margin-bottom: 20px;
+    .step-box {
+        padding: 26px 12px 19px;
+    }
+
+
+
+    /* Artist Section */
+    .artst-sec {
+        padding: 50px 0;
+    }
+
+    .news {
+        padding: 10px;
+    }
+
+    .news-cntn {
         text-align: center;
     }
 
-    .step-box {
-        padding: 40px 12px 25px;
-        margin-bottom: 45px;
+    .emailInput-group,
+    .news-img {
+        margin: 0 auto;
     }
 
-    .sell-cntn>p {
-        font-size: 12px;
-        margin-block: 20px;
+    /* Footer Section */
+    .ftr-cntn,
+    .ftr-cntn2 {
+        text-align: center;
     }
 
-    /* Sell Section */
-    .sell-sec {
-        padding: 80px 0;
+
+    .ftr-logo {
+        margin: 0 auto;
     }
 
-    .sell-cntn {
-        max-width: 100%;
-        margin-bottom: 20px;
+    .ftrSocial-list {
+        margin: 0 auto;
     }
 
-    .step-box {
-        padding: 40px 12px 25px;
-        margin-bottom: 45px;
+    .ftr-store {
+        margin: 0 auto;
     }
 
-    .sell-cntn>p {
-        font-size: 12px;
-        margin-block: 20px;
-    }
+
 }
 
 @media screen and (max-width: 576px) {
@@ -1328,42 +1613,10 @@ h3 {
     }
 
     /* Auction Section */
-
-    .bid-btn {
-        padding: 3px 15px;
-        font-size: 11px;
-        bottom: -41px;
-        left: -5px;
+    .swiper1 {
+        padding: 45px 0 30px;
     }
 
-    .card-price {
-        left: 7px;
-        bottom: 15px;
-        padding: 3px 4px;
-    }
-
-    .price-hdr {
-        margin-right: 0;
-        font-size: 8px;
-    }
-
-    .price-tag {
-        font-size: 5px;
-    }
-
-    .card-name {
-        top: 8px;
-        right: 4px;
-        text-align: center;
-    }
-
-    .cardSpan-1 {
-        font-size: 6px;
-    }
-
-    .cardSpan-2 {
-        font-size: 8px;
-    }
 
     .title2-span {
         font-size: 42px;
@@ -1408,6 +1661,10 @@ h3 {
         padding: 50px 0;
     }
 
+    .step-box {
+        margin-bottom: 30px;
+    }
+
     .sell-cntn>p {
         font-size: 10px;
     }
@@ -1418,14 +1675,7 @@ h3 {
         margin: 0 auto;
     }
 
-    .step-box {
-        padding: 26px 12px 19px;
-        margin-bottom: 30px;
-    }
 
-    .step-box-btm {
-        margin-bottom: 30px;
-    }
 
     /* Sell Section */
     .sell-sec {
@@ -1442,12 +1692,18 @@ h3 {
         margin: 0 auto;
     }
 
-    .step-box {
-        padding: 26px 12px 19px;
-        margin-bottom: 30px;
+
+
+    /* Artist Section */
+    .news-img {
+        width: 153px;
     }
 
-    .step-box-btm {
-        margin-bottom: 30px;
+    .title-4 {
+        font-size: 22px;
+    }
+
+    .news-cntn>p {
+        font-size: 10px;
     }
 }

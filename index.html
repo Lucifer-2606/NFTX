@@ -19,852 +19,1023 @@
 </head>
 
 <body>
-    <!-- Header Section -->
-    <header class="hdr-sec">
-        <nav class="navbar navbar-expand-xl">
-            <div class="container hdr-container">
-                <div class="nav-logo">
-                    <a class="navbar-brand" href="./index.html"><img src="./assets/logo.png" alt="" /></a>
-                </div>
-
-                <div class="offcanvas offcanvas-end" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1"
-                    id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
-                    <div class="offcanvas-header me-auto">
-                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close">
-                            <i class="fa-solid fa-xmark"></i>
-                        </button>
-                    </div>
-                    <ul class="navbar-nav m-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Discover</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#">Marketplace</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#">About</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="navbtn-list d-flex align-items-center">
-                    <div class="btn-list">
-                        <a href="" class="navbtn-link">
-                            <i class="fa-solid fa-magnifying-glass"></i>
-                        </a>
-                    </div>
-                    <div class="btn-list">
-                        <a href="" class="navbtn-link">
-                            <i class="fa-solid fa-cart-shopping"></i>
-                        </a>
-                    </div>
-                    <div class="voltage-button">
-                        <a href="" class="primary-btn"> Connect Wallet </a>
-                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 234.6 61.3"
-                            preserveAspectRatio="none" xml:space="preserve">
-
-                            <filter id="glow">
-                                <feGaussianBlur class="blur" result="coloredBlur" stdDeviation="2"></feGaussianBlur>
-                                <feTurbulence type="fractalNoise" baseFrequency="0.075" numOctaves="0.3"
-                                    result="turbulence"></feTurbulence>
-                                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="30" xChannelSelector="R"
-                                    yChannelSelector="G" result="displace"></feDisplacementMap>
-                                <feMerge>
-                                    <feMergeNode in="coloredBlur"></feMergeNode>
-                                    <feMergeNode in="coloredBlur"></feMergeNode>
-                                    <feMergeNode in="coloredBlur"></feMergeNode>
-                                    <feMergeNode in="displace"></feMergeNode>
-                                    <feMergeNode in="SourceGraphic"></feMergeNode>
-                                </feMerge>
-                            </filter>
-                            <path class="voltage line-1"
-                                d="m216.3 51.2c-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 6.8-7.3 6.8-3.7 0-3.7-4.6-7.3-4.6-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-0.9-7.3-0.9-3.7 0-3.7-2.7-7.3-2.7-3.7 0-3.7 7.8-7.3 7.8-3.7 0-3.7-4.9-7.3-4.9-3.7 0-3.7-7.8-7.3-7.8-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 3.1-7.3 3.1-3.7 0-3.7 10.9-7.3 10.9-3.7 0-3.7-12.5-7.3-12.5-3.7 0-3.7 4.6-7.3 4.6-3.7 0-3.7 4.5-7.3 4.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-10-7.3-10-3.7 0-3.7-0.4-7.3-0.4-3.7 0-3.7 2.3-7.3 2.3-3.7 0-3.7 7.1-7.3 7.1-3.7 0-3.7-11.2-7.3-11.2-3.7 0-3.7 3.5-7.3 3.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-2.9-7.3-2.9-3.7 0-3.7 8.4-7.3 8.4-3.7 0-3.7-14.6-7.3-14.6-3.7 0-3.7 5.8-7.3 5.8-2.2 0-3.8-0.4-5.5-1.5-1.8-1.1-1.8-2.9-2.9-4.8-1-1.8 1.9-2.7 1.9-4.8 0-3.4-2.1-3.4-2.1-6.8s-9.9-3.4-9.9-6.8 8-3.4 8-6.8c0-2.2 2.1-2.4 3.1-4.2 1.1-1.8 0.2-3.9 2-5 1.8-1 3.1-7.9 5.3-7.9 3.7 0 3.7 0.9 7.3 0.9 3.7 0 3.7 6.7 7.3 6.7 3.7 0 3.7-1.8 7.3-1.8 3.7 0 3.7-0.6 7.3-0.6 3.7 0 3.7-7.8 7.3-7.8h7.3c3.7 0 3.7 4.7 7.3 4.7 3.7 0 3.7-1.1 7.3-1.1 3.7 0 3.7 11.6 7.3 11.6 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-12.9 7.3-12.9 3.7 0 3.7 10.9 7.3 10.9 3.7 0 3.7 1.3 7.3 1.3 3.7 0 3.7-8.7 7.3-8.7 3.7 0 3.7 11.5 7.3 11.5 3.7 0 3.7-1.4 7.3-1.4 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-5.8 7.3-5.8 3.7 0 3.7-1.3 7.3-1.3 3.7 0 3.7 6.6 7.3 6.6s3.7-9.3 7.3-9.3c3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7 8.5 7.3 8.5 3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7-1.5 7.3-1.5 3.7 0 3.7 1.6 7.3 1.6s3.7-5.1 7.3-5.1c2.2 0 0.6 9.6 2.4 10.7s4.1-2 5.1-0.1c1 1.8 10.3 2.2 10.3 4.3 0 3.4-10.7 3.4-10.7 6.8s1.2 3.4 1.2 6.8 1.9 3.4 1.9 6.8c0 2.2 7.2 7.7 6.2 9.5-1.1 1.8-12.3-6.5-14.1-5.5-1.7 0.9-0.1 6.2-2.2 6.2z"
-                                fill="transparent" stroke="#fff"></path>
-                            <path class="voltage line-2"
-                                d="m216.3 52.1c-3 0-3-0.5-6-0.5s-3 3-6 3-3-2-6-2-3 1.6-6 1.6-3-0.4-6-0.4-3-1.2-6-1.2-3 3.4-6 3.4-3-2.2-6-2.2-3-3.4-6-3.4-3-0.5-6-0.5-3 1.4-6 1.4-3 4.8-6 4.8-3-5.5-6-5.5-3 2-6 2-3 2-6 2-3 1.6-6 1.6-3-4.4-6-4.4-3-0.2-6-0.2-3 1-6 1-3 3.1-6 3.1-3-4.9-6-4.9-3 1.5-6 1.5-3 1.6-6 1.6-3-1.3-6-1.3-3 3.7-6 3.7-3-6.4-6-6.4-3 2.5-6 2.5h-6c-3 0-3-0.6-6-0.6s-3-1.4-6-1.4-3 0.9-6 0.9-3 4.3-6 4.3-3-3.5-6-3.5c-2.2 0-3.4-1.3-5.2-2.3-1.8-1.1-3.6-1.5-4.6-3.3s-4.4-3.5-4.4-5.7c0-3.4 0.4-3.4 0.4-6.8s2.9-3.4 2.9-6.8-0.8-3.4-0.8-6.8c0-2.2 0.3-4.2 1.3-5.9 1.1-1.8 0.8-6.2 2.6-7.3 1.8-1 5.5-2 7.7-2 3 0 3 2 6 2s3-0.5 6-0.5 3 5.1 6 5.1 3-1.1 6-1.1 3-5.6 6-5.6 3 4.8 6 4.8 3 0.6 6 0.6 3-3.8 6-3.8 3 5.1 6 5.1 3-0.6 6-0.6 3-1.2 6-1.2 3-2.6 6-2.6 3-0.6 6-0.6 3 2.9 6 2.9 3-4.1 6-4.1 3 0.1 6 0.1 3 3.7 6 3.7 3 0.1 6 0.1 3-0.6 6-0.6 3 0.7 6 0.7 3-2.2 6-2.2 3 4.4 6 4.4 3-1.7 6-1.7 3-4 6-4 3 4.7 6 4.7 3-0.5 6-0.5 3-0.8 6-0.8 3-3.8 6-3.8 3 6.3 6 6.3 3-4.8 6-4.8 3 1.9 6 1.9 3-1.9 6-1.9 3 1.3 6 1.3c2.2 0 5-0.5 6.7 0.5 1.8 1.1 2.4 4 3.5 5.8 1 1.8 0.3 3.7 0.3 5.9 0 3.4 3.4 3.4 3.4 6.8s-3.3 3.4-3.3 6.8 4 3.4 4 6.8c0 2.2-6 2.7-7 4.4-1.1 1.8 1.1 6.7-0.7 7.7-1.6 0.8-4.7-1.1-6.8-1.1z"
-                                fill="transparent" stroke="#fff"></path>
-                        </svg>
-                        <div class="dots">
-                            <div class="dot dot-1"></div>
-                            <div class="dot dot-2"></div>
-                            <div class="dot dot-3"></div>
-                            <div class="dot dot-4"></div>
-                            <div class="dot dot-5"></div>
-                        </div>
-                    </div>
-                </div>
-                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
-                    data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling">
-                    <span class="navbar-toggler-icon">
-                        <i class="fa-solid fa-bars"></i>
-                    </span>
-                </button>
+    <!-- Loader Section -->
+    <div id="onload-loader">
+        <div class="loader">
+            <div class="intern">
             </div>
-        </nav>
-    </header>
-    <main>
-        <!-- Banner Section -->
-        <section class="bnr-sec">
-            <div class="container bnr-container">
-                <div class="bnr-hdr">
-                    <h1 class="title-1">
-                        Create, Explore & Collect Digital Art
-                        <span class="title-span">NFTs</span>
-                    </h1>
-                </div>
-                <div class="row">
-                    <div class="col-12 col-xl-4">
-                        <div class="bnr-cntn">
-                            <p class="para">
-                                Buy and sell NFTs from the world’s top artists. More than
-                                10,000 premium digital
-                            </p>
-                            <div class="bnr-btn">
-                                <div class="voltage-button">
-                                <a href="" class="primary-btn secondary-btn">Get Started</a>
-                                 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 234.6 61.3"
-                            preserveAspectRatio="none" xml:space="preserve">
-
-                            <filter id="glow">
-                                <feGaussianBlur class="blur" result="coloredBlur" stdDeviation="2"></feGaussianBlur>
-                                <feTurbulence type="fractalNoise" baseFrequency="0.075" numOctaves="0.3"
-                                    result="turbulence"></feTurbulence>
-                                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="30" xChannelSelector="R"
-                                    yChannelSelector="G" result="displace"></feDisplacementMap>
-                                <feMerge>
-                                    <feMergeNode in="coloredBlur"></feMergeNode>
-                                    <feMergeNode in="coloredBlur"></feMergeNode>
-                                    <feMergeNode in="coloredBlur"></feMergeNode>
-                                    <feMergeNode in="displace"></feMergeNode>
-                                    <feMergeNode in="SourceGraphic"></feMergeNode>
-                                </feMerge>
-                            </filter>
-                            <path class="voltage line-1"
-                                d="m216.3 51.2c-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 6.8-7.3 6.8-3.7 0-3.7-4.6-7.3-4.6-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-0.9-7.3-0.9-3.7 0-3.7-2.7-7.3-2.7-3.7 0-3.7 7.8-7.3 7.8-3.7 0-3.7-4.9-7.3-4.9-3.7 0-3.7-7.8-7.3-7.8-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 3.1-7.3 3.1-3.7 0-3.7 10.9-7.3 10.9-3.7 0-3.7-12.5-7.3-12.5-3.7 0-3.7 4.6-7.3 4.6-3.7 0-3.7 4.5-7.3 4.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-10-7.3-10-3.7 0-3.7-0.4-7.3-0.4-3.7 0-3.7 2.3-7.3 2.3-3.7 0-3.7 7.1-7.3 7.1-3.7 0-3.7-11.2-7.3-11.2-3.7 0-3.7 3.5-7.3 3.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-2.9-7.3-2.9-3.7 0-3.7 8.4-7.3 8.4-3.7 0-3.7-14.6-7.3-14.6-3.7 0-3.7 5.8-7.3 5.8-2.2 0-3.8-0.4-5.5-1.5-1.8-1.1-1.8-2.9-2.9-4.8-1-1.8 1.9-2.7 1.9-4.8 0-3.4-2.1-3.4-2.1-6.8s-9.9-3.4-9.9-6.8 8-3.4 8-6.8c0-2.2 2.1-2.4 3.1-4.2 1.1-1.8 0.2-3.9 2-5 1.8-1 3.1-7.9 5.3-7.9 3.7 0 3.7 0.9 7.3 0.9 3.7 0 3.7 6.7 7.3 6.7 3.7 0 3.7-1.8 7.3-1.8 3.7 0 3.7-0.6 7.3-0.6 3.7 0 3.7-7.8 7.3-7.8h7.3c3.7 0 3.7 4.7 7.3 4.7 3.7 0 3.7-1.1 7.3-1.1 3.7 0 3.7 11.6 7.3 11.6 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-12.9 7.3-12.9 3.7 0 3.7 10.9 7.3 10.9 3.7 0 3.7 1.3 7.3 1.3 3.7 0 3.7-8.7 7.3-8.7 3.7 0 3.7 11.5 7.3 11.5 3.7 0 3.7-1.4 7.3-1.4 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-5.8 7.3-5.8 3.7 0 3.7-1.3 7.3-1.3 3.7 0 3.7 6.6 7.3 6.6s3.7-9.3 7.3-9.3c3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7 8.5 7.3 8.5 3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7-1.5 7.3-1.5 3.7 0 3.7 1.6 7.3 1.6s3.7-5.1 7.3-5.1c2.2 0 0.6 9.6 2.4 10.7s4.1-2 5.1-0.1c1 1.8 10.3 2.2 10.3 4.3 0 3.4-10.7 3.4-10.7 6.8s1.2 3.4 1.2 6.8 1.9 3.4 1.9 6.8c0 2.2 7.2 7.7 6.2 9.5-1.1 1.8-12.3-6.5-14.1-5.5-1.7 0.9-0.1 6.2-2.2 6.2z"
-                                fill="transparent" stroke="#fff"></path>
-                            <path class="voltage line-2"
-                                d="m216.3 52.1c-3 0-3-0.5-6-0.5s-3 3-6 3-3-2-6-2-3 1.6-6 1.6-3-0.4-6-0.4-3-1.2-6-1.2-3 3.4-6 3.4-3-2.2-6-2.2-3-3.4-6-3.4-3-0.5-6-0.5-3 1.4-6 1.4-3 4.8-6 4.8-3-5.5-6-5.5-3 2-6 2-3 2-6 2-3 1.6-6 1.6-3-4.4-6-4.4-3-0.2-6-0.2-3 1-6 1-3 3.1-6 3.1-3-4.9-6-4.9-3 1.5-6 1.5-3 1.6-6 1.6-3-1.3-6-1.3-3 3.7-6 3.7-3-6.4-6-6.4-3 2.5-6 2.5h-6c-3 0-3-0.6-6-0.6s-3-1.4-6-1.4-3 0.9-6 0.9-3 4.3-6 4.3-3-3.5-6-3.5c-2.2 0-3.4-1.3-5.2-2.3-1.8-1.1-3.6-1.5-4.6-3.3s-4.4-3.5-4.4-5.7c0-3.4 0.4-3.4 0.4-6.8s2.9-3.4 2.9-6.8-0.8-3.4-0.8-6.8c0-2.2 0.3-4.2 1.3-5.9 1.1-1.8 0.8-6.2 2.6-7.3 1.8-1 5.5-2 7.7-2 3 0 3 2 6 2s3-0.5 6-0.5 3 5.1 6 5.1 3-1.1 6-1.1 3-5.6 6-5.6 3 4.8 6 4.8 3 0.6 6 0.6 3-3.8 6-3.8 3 5.1 6 5.1 3-0.6 6-0.6 3-1.2 6-1.2 3-2.6 6-2.6 3-0.6 6-0.6 3 2.9 6 2.9 3-4.1 6-4.1 3 0.1 6 0.1 3 3.7 6 3.7 3 0.1 6 0.1 3-0.6 6-0.6 3 0.7 6 0.7 3-2.2 6-2.2 3 4.4 6 4.4 3-1.7 6-1.7 3-4 6-4 3 4.7 6 4.7 3-0.5 6-0.5 3-0.8 6-0.8 3-3.8 6-3.8 3 6.3 6 6.3 3-4.8 6-4.8 3 1.9 6 1.9 3-1.9 6-1.9 3 1.3 6 1.3c2.2 0 5-0.5 6.7 0.5 1.8 1.1 2.4 4 3.5 5.8 1 1.8 0.3 3.7 0.3 5.9 0 3.4 3.4 3.4 3.4 6.8s-3.3 3.4-3.3 6.8 4 3.4 4 6.8c0 2.2-6 2.7-7 4.4-1.1 1.8 1.1 6.7-0.7 7.7-1.6 0.8-4.7-1.1-6.8-1.1z"
-                                fill="transparent" stroke="#fff"></path>
-                        </svg>
-                        <div class="dots">
-                            <div class="dot dot-1"></div>
-                            <div class="dot dot-2"></div>
-                            <div class="dot dot-3"></div>
-                            <div class="dot dot-4"></div>
-                            <div class="dot dot-5"></div>
-                        </div>
-                                
-                            </div>
-                            <div class="voltage-button">
-                                <a href="" class="tertiary-btn primary-btn">Details</a>
-                                <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 234.6 61.3"
-                            preserveAspectRatio="none" xml:space="preserve">
-
-                            <filter id="glow">
-                                <feGaussianBlur class="blur" result="coloredBlur" stdDeviation="2"></feGaussianBlur>
-                                <feTurbulence type="fractalNoise" baseFrequency="0.075" numOctaves="0.3"
-                                    result="turbulence"></feTurbulence>
-                                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="30" xChannelSelector="R"
-                                    yChannelSelector="G" result="displace"></feDisplacementMap>
-                                <feMerge>
-                                    <feMergeNode in="coloredBlur"></feMergeNode>
-                                    <feMergeNode in="coloredBlur"></feMergeNode>
-                                    <feMergeNode in="coloredBlur"></feMergeNode>
-                                    <feMergeNode in="displace"></feMergeNode>
-                                    <feMergeNode in="SourceGraphic"></feMergeNode>
-                                </feMerge>
-                            </filter>
-                            <path class="voltage line-1"
-                                d="m216.3 51.2c-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 6.8-7.3 6.8-3.7 0-3.7-4.6-7.3-4.6-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-0.9-7.3-0.9-3.7 0-3.7-2.7-7.3-2.7-3.7 0-3.7 7.8-7.3 7.8-3.7 0-3.7-4.9-7.3-4.9-3.7 0-3.7-7.8-7.3-7.8-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 3.1-7.3 3.1-3.7 0-3.7 10.9-7.3 10.9-3.7 0-3.7-12.5-7.3-12.5-3.7 0-3.7 4.6-7.3 4.6-3.7 0-3.7 4.5-7.3 4.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-10-7.3-10-3.7 0-3.7-0.4-7.3-0.4-3.7 0-3.7 2.3-7.3 2.3-3.7 0-3.7 7.1-7.3 7.1-3.7 0-3.7-11.2-7.3-11.2-3.7 0-3.7 3.5-7.3 3.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-2.9-7.3-2.9-3.7 0-3.7 8.4-7.3 8.4-3.7 0-3.7-14.6-7.3-14.6-3.7 0-3.7 5.8-7.3 5.8-2.2 0-3.8-0.4-5.5-1.5-1.8-1.1-1.8-2.9-2.9-4.8-1-1.8 1.9-2.7 1.9-4.8 0-3.4-2.1-3.4-2.1-6.8s-9.9-3.4-9.9-6.8 8-3.4 8-6.8c0-2.2 2.1-2.4 3.1-4.2 1.1-1.8 0.2-3.9 2-5 1.8-1 3.1-7.9 5.3-7.9 3.7 0 3.7 0.9 7.3 0.9 3.7 0 3.7 6.7 7.3 6.7 3.7 0 3.7-1.8 7.3-1.8 3.7 0 3.7-0.6 7.3-0.6 3.7 0 3.7-7.8 7.3-7.8h7.3c3.7 0 3.7 4.7 7.3 4.7 3.7 0 3.7-1.1 7.3-1.1 3.7 0 3.7 11.6 7.3 11.6 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-12.9 7.3-12.9 3.7 0 3.7 10.9 7.3 10.9 3.7 0 3.7 1.3 7.3 1.3 3.7 0 3.7-8.7 7.3-8.7 3.7 0 3.7 11.5 7.3 11.5 3.7 0 3.7-1.4 7.3-1.4 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-5.8 7.3-5.8 3.7 0 3.7-1.3 7.3-1.3 3.7 0 3.7 6.6 7.3 6.6s3.7-9.3 7.3-9.3c3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7 8.5 7.3 8.5 3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7-1.5 7.3-1.5 3.7 0 3.7 1.6 7.3 1.6s3.7-5.1 7.3-5.1c2.2 0 0.6 9.6 2.4 10.7s4.1-2 5.1-0.1c1 1.8 10.3 2.2 10.3 4.3 0 3.4-10.7 3.4-10.7 6.8s1.2 3.4 1.2 6.8 1.9 3.4 1.9 6.8c0 2.2 7.2 7.7 6.2 9.5-1.1 1.8-12.3-6.5-14.1-5.5-1.7 0.9-0.1 6.2-2.2 6.2z"
-                                fill="transparent" stroke="#fff"></path>
-                            <path class="voltage line-2"
-                                d="m216.3 52.1c-3 0-3-0.5-6-0.5s-3 3-6 3-3-2-6-2-3 1.6-6 1.6-3-0.4-6-0.4-3-1.2-6-1.2-3 3.4-6 3.4-3-2.2-6-2.2-3-3.4-6-3.4-3-0.5-6-0.5-3 1.4-6 1.4-3 4.8-6 4.8-3-5.5-6-5.5-3 2-6 2-3 2-6 2-3 1.6-6 1.6-3-4.4-6-4.4-3-0.2-6-0.2-3 1-6 1-3 3.1-6 3.1-3-4.9-6-4.9-3 1.5-6 1.5-3 1.6-6 1.6-3-1.3-6-1.3-3 3.7-6 3.7-3-6.4-6-6.4-3 2.5-6 2.5h-6c-3 0-3-0.6-6-0.6s-3-1.4-6-1.4-3 0.9-6 0.9-3 4.3-6 4.3-3-3.5-6-3.5c-2.2 0-3.4-1.3-5.2-2.3-1.8-1.1-3.6-1.5-4.6-3.3s-4.4-3.5-4.4-5.7c0-3.4 0.4-3.4 0.4-6.8s2.9-3.4 2.9-6.8-0.8-3.4-0.8-6.8c0-2.2 0.3-4.2 1.3-5.9 1.1-1.8 0.8-6.2 2.6-7.3 1.8-1 5.5-2 7.7-2 3 0 3 2 6 2s3-0.5 6-0.5 3 5.1 6 5.1 3-1.1 6-1.1 3-5.6 6-5.6 3 4.8 6 4.8 3 0.6 6 0.6 3-3.8 6-3.8 3 5.1 6 5.1 3-0.6 6-0.6 3-1.2 6-1.2 3-2.6 6-2.6 3-0.6 6-0.6 3 2.9 6 2.9 3-4.1 6-4.1 3 0.1 6 0.1 3 3.7 6 3.7 3 0.1 6 0.1 3-0.6 6-0.6 3 0.7 6 0.7 3-2.2 6-2.2 3 4.4 6 4.4 3-1.7 6-1.7 3-4 6-4 3 4.7 6 4.7 3-0.5 6-0.5 3-0.8 6-0.8 3-3.8 6-3.8 3 6.3 6 6.3 3-4.8 6-4.8 3 1.9 6 1.9 3-1.9 6-1.9 3 1.3 6 1.3c2.2 0 5-0.5 6.7 0.5 1.8 1.1 2.4 4 3.5 5.8 1 1.8 0.3 3.7 0.3 5.9 0 3.4 3.4 3.4 3.4 6.8s-3.3 3.4-3.3 6.8 4 3.4 4 6.8c0 2.2-6 2.7-7 4.4-1.1 1.8 1.1 6.7-0.7 7.7-1.6 0.8-4.7-1.1-6.8-1.1z"
-                                fill="transparent" stroke="#fff"></path>
-                        </svg>
-                        <div class="dots">
-                            <div class="dot dot-1"></div>
-                            <div class="dot dot-2"></div>
-                            <div class="dot dot-3"></div>
-                            <div class="dot dot-4"></div>
-                            <div class="dot dot-5"></div>
-                        </div>
-                            </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-12 col-xl-4">
-                        <div class="bnr-img">
-                            <img class="blob-bg" src="./assets/apebackgrooundBG.png" alt="" />
-                            <img class="ape-img" src="./assets/ape-bg.png" alt="" />
-                        </div>
-                    </div>
-                    <div class="col-12 col-xl-4">
-                        <div class="stats-container">
-                            <div class="stat-box">
-                                <h2 class="count" data-target="78000">0</h2>
-                                <p class="stats-name">Active user</p>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="stat-box">
-                                <h2 class="count" data-target="27000">0</h2>
-                                <p class="stats-name">Artist</p>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="stat-box">
-                                <h2 class="count" data-target="44000">0</h2>
-                                <p class="stats-name">Collectors</p>
-                            </div>
-                        </div>
-                    </div>
+            <div class="external-shadow">
+                <div class="central">
                 </div>
             </div>
-        </section>
-        <!-- Auction Section -->
-        <section class="actn-sec">
-            <div class="container actn-container">
-                <div class="row actn-row">
-                    <div class="col">
-                        <div class="actn-hdr">
-                            <h2 class="title-2">
-                                Trending
-                                <span class="title2-span">Auctions</span>
-                            </h2>
-                        </div>
+        </div>
+    </div>
+
+    <div id="onload-content" class="onload-hidden">
+
+        <!-- Header Section -->
+        <header class="hdr-sec">
+            <nav class="navbar navbar-expand-xl">
+                <div class="container hdr-container">
+                    <div class="nav-logo">
+                        <a class="navbar-brand" href="./index.html"><img src="./assets/logo.png" alt="" /></a>
                     </div>
-                    <div class="col">
-                        <div class="actn-para">
-                            <p class="para para-2">
-                                Buy and sell NFTs from the world’s top artists. More than
-                                10,000 premium digital
-                            </p>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="button-container">
-                            <button class="button-3d btn-prev">
-                                <div class="button-top">
-                                    <span class="material-icons">❮</span>
-                                </div>
-                                <div class="button-bottom"></div>
-                                <div class="button-base"></div>
-                            </button>
-                            <button class="button-3d btn-next">
-                                <div class="button-top">
-                                    <span class="material-icons">❯</span>
-                                </div>
-                                <div class="button-bottom"></div>
-                                <div class="button-base"></div>
+
+                    <div class="offcanvas offcanvas-end" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1"
+                        id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
+                        <div class="offcanvas-header me-auto">
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close">
+                                <i class="fa-solid fa-xmark"></i>
                             </button>
                         </div>
+                        <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Discover</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Marketplace</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">About</a>
+                            </li>
+                        </ul>
                     </div>
-                </div>
-                <div class="swiper">
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide">
-                            <div class="slide-img">
-                                <img src="./assets/1.png" alt="" />
-                            </div>
-                            <div class="card-name">
-                                <span class="cardSpan-1"> Collection </span>
-                                <span class="cardSpan-2">Go Easy</span>
-                            </div>
-                            <div class="card-price">
-                                <span class="price-hdr">Price
-                                    <span class="price-tag">0.0046 ETH</span>
-                                </span>
-
-                                <span class="price-hdr">Owners
-                                    <span class="price-tag">10K</span>
-                                </span>
-                            </div>
-                            <button class="bid-btn">bid now</button>
+                    <div class="navbtn-list d-flex align-items-center">
+                        <div class="btn-list">
+                            <a href="" class="navbtn-link">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </a>
                         </div>
-                        <div class="swiper-slide">
-                            <div class="slide-img">
-                                <img src="./assets/2.png" alt="" />
-                            </div>
-                            <div class="card-name">
-                                <span class="cardSpan-1"> Collection </span>
-                                <span class="cardSpan-2">Arbinatus</span>
-                            </div>
-                            <div class="card-price">
-                                <span class="price-hdr">Price
-                                    <span class="price-tag">0.076 ETH</span>
-                                </span>
-
-                                <span class="price-hdr">Owners
-                                    <span class="price-tag">786k</span>
-                                </span>
-                            </div>
-                            <button class="bid-btn">bid now</button>
+                        <div class="btn-list">
+                            <a href="" class="navbtn-link">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
                         </div>
-                        <div class="swiper-slide">
-                            <div class="slide-img">
-                                <img src="./assets/3.png" alt="" />
-                            </div>
-                            <div class="card-name">
-                                <span class="cardSpan-1"> Collection </span>
-                                <span class="cardSpan-2">GW00NS</span>
-                            </div>
-                            <div class="card-price">
-                                <span class="price-hdr">Price
-                                    <span class="price-tag">0.0654 ETH</span>
-                                </span>
+                        <div class="voltage-button">
+                            <a href="" class="primary-btn"> Connect Wallet </a>
+                            <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
+                                viewBox="0 0 234.6 61.3" preserveAspectRatio="none" xml:space="preserve">
 
-                                <span class="price-hdr">Owners
-                                    <span class="price-tag">300K</span>
-                                </span>
+                                <filter id="glow">
+                                    <feGaussianBlur class="blur" result="coloredBlur" stdDeviation="2"></feGaussianBlur>
+                                    <feTurbulence type="fractalNoise" baseFrequency="0.075" numOctaves="0.3"
+                                        result="turbulence"></feTurbulence>
+                                    <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="30"
+                                        xChannelSelector="R" yChannelSelector="G" result="displace"></feDisplacementMap>
+                                    <feMerge>
+                                        <feMergeNode in="coloredBlur"></feMergeNode>
+                                        <feMergeNode in="coloredBlur"></feMergeNode>
+                                        <feMergeNode in="coloredBlur"></feMergeNode>
+                                        <feMergeNode in="displace"></feMergeNode>
+                                        <feMergeNode in="SourceGraphic"></feMergeNode>
+                                    </feMerge>
+                                </filter>
+                                <path class="voltage line-1"
+                                    d="m216.3 51.2c-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 6.8-7.3 6.8-3.7 0-3.7-4.6-7.3-4.6-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-0.9-7.3-0.9-3.7 0-3.7-2.7-7.3-2.7-3.7 0-3.7 7.8-7.3 7.8-3.7 0-3.7-4.9-7.3-4.9-3.7 0-3.7-7.8-7.3-7.8-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 3.1-7.3 3.1-3.7 0-3.7 10.9-7.3 10.9-3.7 0-3.7-12.5-7.3-12.5-3.7 0-3.7 4.6-7.3 4.6-3.7 0-3.7 4.5-7.3 4.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-10-7.3-10-3.7 0-3.7-0.4-7.3-0.4-3.7 0-3.7 2.3-7.3 2.3-3.7 0-3.7 7.1-7.3 7.1-3.7 0-3.7-11.2-7.3-11.2-3.7 0-3.7 3.5-7.3 3.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-2.9-7.3-2.9-3.7 0-3.7 8.4-7.3 8.4-3.7 0-3.7-14.6-7.3-14.6-3.7 0-3.7 5.8-7.3 5.8-2.2 0-3.8-0.4-5.5-1.5-1.8-1.1-1.8-2.9-2.9-4.8-1-1.8 1.9-2.7 1.9-4.8 0-3.4-2.1-3.4-2.1-6.8s-9.9-3.4-9.9-6.8 8-3.4 8-6.8c0-2.2 2.1-2.4 3.1-4.2 1.1-1.8 0.2-3.9 2-5 1.8-1 3.1-7.9 5.3-7.9 3.7 0 3.7 0.9 7.3 0.9 3.7 0 3.7 6.7 7.3 6.7 3.7 0 3.7-1.8 7.3-1.8 3.7 0 3.7-0.6 7.3-0.6 3.7 0 3.7-7.8 7.3-7.8h7.3c3.7 0 3.7 4.7 7.3 4.7 3.7 0 3.7-1.1 7.3-1.1 3.7 0 3.7 11.6 7.3 11.6 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-12.9 7.3-12.9 3.7 0 3.7 10.9 7.3 10.9 3.7 0 3.7 1.3 7.3 1.3 3.7 0 3.7-8.7 7.3-8.7 3.7 0 3.7 11.5 7.3 11.5 3.7 0 3.7-1.4 7.3-1.4 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-5.8 7.3-5.8 3.7 0 3.7-1.3 7.3-1.3 3.7 0 3.7 6.6 7.3 6.6s3.7-9.3 7.3-9.3c3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7 8.5 7.3 8.5 3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7-1.5 7.3-1.5 3.7 0 3.7 1.6 7.3 1.6s3.7-5.1 7.3-5.1c2.2 0 0.6 9.6 2.4 10.7s4.1-2 5.1-0.1c1 1.8 10.3 2.2 10.3 4.3 0 3.4-10.7 3.4-10.7 6.8s1.2 3.4 1.2 6.8 1.9 3.4 1.9 6.8c0 2.2 7.2 7.7 6.2 9.5-1.1 1.8-12.3-6.5-14.1-5.5-1.7 0.9-0.1 6.2-2.2 6.2z"
+                                    fill="transparent" stroke="#fff"></path>
+                                <path class="voltage line-2"
+                                    d="m216.3 52.1c-3 0-3-0.5-6-0.5s-3 3-6 3-3-2-6-2-3 1.6-6 1.6-3-0.4-6-0.4-3-1.2-6-1.2-3 3.4-6 3.4-3-2.2-6-2.2-3-3.4-6-3.4-3-0.5-6-0.5-3 1.4-6 1.4-3 4.8-6 4.8-3-5.5-6-5.5-3 2-6 2-3 2-6 2-3 1.6-6 1.6-3-4.4-6-4.4-3-0.2-6-0.2-3 1-6 1-3 3.1-6 3.1-3-4.9-6-4.9-3 1.5-6 1.5-3 1.6-6 1.6-3-1.3-6-1.3-3 3.7-6 3.7-3-6.4-6-6.4-3 2.5-6 2.5h-6c-3 0-3-0.6-6-0.6s-3-1.4-6-1.4-3 0.9-6 0.9-3 4.3-6 4.3-3-3.5-6-3.5c-2.2 0-3.4-1.3-5.2-2.3-1.8-1.1-3.6-1.5-4.6-3.3s-4.4-3.5-4.4-5.7c0-3.4 0.4-3.4 0.4-6.8s2.9-3.4 2.9-6.8-0.8-3.4-0.8-6.8c0-2.2 0.3-4.2 1.3-5.9 1.1-1.8 0.8-6.2 2.6-7.3 1.8-1 5.5-2 7.7-2 3 0 3 2 6 2s3-0.5 6-0.5 3 5.1 6 5.1 3-1.1 6-1.1 3-5.6 6-5.6 3 4.8 6 4.8 3 0.6 6 0.6 3-3.8 6-3.8 3 5.1 6 5.1 3-0.6 6-0.6 3-1.2 6-1.2 3-2.6 6-2.6 3-0.6 6-0.6 3 2.9 6 2.9 3-4.1 6-4.1 3 0.1 6 0.1 3 3.7 6 3.7 3 0.1 6 0.1 3-0.6 6-0.6 3 0.7 6 0.7 3-2.2 6-2.2 3 4.4 6 4.4 3-1.7 6-1.7 3-4 6-4 3 4.7 6 4.7 3-0.5 6-0.5 3-0.8 6-0.8 3-3.8 6-3.8 3 6.3 6 6.3 3-4.8 6-4.8 3 1.9 6 1.9 3-1.9 6-1.9 3 1.3 6 1.3c2.2 0 5-0.5 6.7 0.5 1.8 1.1 2.4 4 3.5 5.8 1 1.8 0.3 3.7 0.3 5.9 0 3.4 3.4 3.4 3.4 6.8s-3.3 3.4-3.3 6.8 4 3.4 4 6.8c0 2.2-6 2.7-7 4.4-1.1 1.8 1.1 6.7-0.7 7.7-1.6 0.8-4.7-1.1-6.8-1.1z"
+                                    fill="transparent" stroke="#fff"></path>
+                            </svg>
+                            <div class="dots">
+                                <div class="dot dot-1"></div>
+                                <div class="dot dot-2"></div>
+                                <div class="dot dot-3"></div>
+                                <div class="dot dot-4"></div>
+                                <div class="dot dot-5"></div>
                             </div>
-                            <button class="bid-btn">bid now</button>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="slide-img">
-                                <img src="./assets/1.png" alt="" />
-                            </div>
-                            <div class="card-name">
-                                <span class="cardSpan-1"> Collection </span>
-                                <span class="cardSpan-2">Go Easy</span>
-                            </div>
-                            <div class="card-price">
-                                <span class="price-hdr">Price
-                                    <span class="price-tag">0.0046 ETH</span>
-                                </span>
-
-                                <span class="price-hdr">Owners
-                                    <span class="price-tag">10K</span>
-                                </span>
-                            </div>
-                            <button class="bid-btn">bid now</button>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="slide-img">
-                                <img src="./assets/2.png" alt="" />
-                            </div>
-                            <div class="card-name">
-                                <span class="cardSpan-1"> Collection </span>
-                                <span class="cardSpan-2">Arbinatus</span>
-                            </div>
-                            <div class="card-price">
-                                <span class="price-hdr">Price
-                                    <span class="price-tag">0.076 ETH</span>
-                                </span>
-
-                                <span class="price-hdr">Owners
-                                    <span class="price-tag">786k</span>
-                                </span>
-                            </div>
-                            <button class="bid-btn">bid now</button>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="slide-img">
-                                <img src="./assets/3.png" alt="" />
-                            </div>
-                            <div class="card-name">
-                                <span class="cardSpan-1"> Collection </span>
-                                <span class="cardSpan-2">GW00NS</span>
-                            </div>
-                            <div class="card-price">
-                                <span class="price-hdr">Price
-                                    <span class="price-tag">0.0654 ETH</span>
-                                </span>
-
-                                <span class="price-hdr">Owners
-                                    <span class="price-tag">300K</span>
-                                </span>
-                            </div>
-                            <button class="bid-btn">bid now</button>
                         </div>
                     </div>
-                    <div class="swiper-pagination"></div>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling">
+                        <span class="navbar-toggler-icon">
+                            <i class="fa-solid fa-bars"></i>
+                        </span>
+                    </button>
                 </div>
-            </div>
-        </section>
+            </nav>
+        </header>
 
-        <!-- Advertisement Section -->
-        <section class="ad-sec">
+        <main>
+            <!-- Banner Section -->
+            <section class="bnr-sec">
+                <div class="container bnr-container">
+                    <div class="bnr-hdr">
+                        <h1 class="title-1">
+                            Create, Explore & Collect Digital Art
+                            <span class="title-span">NFTs</span>
+                        </h1>
+                    </div>
+                    <div class="row">
+                        <div class="col-12 col-xl-4">
+                            <div class="bnr-cntn">
+                                <p class="para">
+                                    Buy and sell NFTs from the world’s top artists. More than
+                                    10,000 premium digital
+                                </p>
+                                <div class="bnr-btn">
+                                    <div class="voltage-button">
+                                        <a href="" class="primary-btn secondary-btn">Get Started</a>
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
+                                            viewBox="0 0 234.6 61.3" preserveAspectRatio="none" xml:space="preserve">
+
+                                            <filter id="glow">
+                                                <feGaussianBlur class="blur" result="coloredBlur" stdDeviation="2">
+                                                </feGaussianBlur>
+                                                <feTurbulence type="fractalNoise" baseFrequency="0.075" numOctaves="0.3"
+                                                    result="turbulence"></feTurbulence>
+                                                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="30"
+                                                    xChannelSelector="R" yChannelSelector="G" result="displace">
+                                                </feDisplacementMap>
+                                                <feMerge>
+                                                    <feMergeNode in="coloredBlur"></feMergeNode>
+                                                    <feMergeNode in="coloredBlur"></feMergeNode>
+                                                    <feMergeNode in="coloredBlur"></feMergeNode>
+                                                    <feMergeNode in="displace"></feMergeNode>
+                                                    <feMergeNode in="SourceGraphic"></feMergeNode>
+                                                </feMerge>
+                                            </filter>
+                                            <path class="voltage line-1"
+                                                d="m216.3 51.2c-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 6.8-7.3 6.8-3.7 0-3.7-4.6-7.3-4.6-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-0.9-7.3-0.9-3.7 0-3.7-2.7-7.3-2.7-3.7 0-3.7 7.8-7.3 7.8-3.7 0-3.7-4.9-7.3-4.9-3.7 0-3.7-7.8-7.3-7.8-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 3.1-7.3 3.1-3.7 0-3.7 10.9-7.3 10.9-3.7 0-3.7-12.5-7.3-12.5-3.7 0-3.7 4.6-7.3 4.6-3.7 0-3.7 4.5-7.3 4.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-10-7.3-10-3.7 0-3.7-0.4-7.3-0.4-3.7 0-3.7 2.3-7.3 2.3-3.7 0-3.7 7.1-7.3 7.1-3.7 0-3.7-11.2-7.3-11.2-3.7 0-3.7 3.5-7.3 3.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-2.9-7.3-2.9-3.7 0-3.7 8.4-7.3 8.4-3.7 0-3.7-14.6-7.3-14.6-3.7 0-3.7 5.8-7.3 5.8-2.2 0-3.8-0.4-5.5-1.5-1.8-1.1-1.8-2.9-2.9-4.8-1-1.8 1.9-2.7 1.9-4.8 0-3.4-2.1-3.4-2.1-6.8s-9.9-3.4-9.9-6.8 8-3.4 8-6.8c0-2.2 2.1-2.4 3.1-4.2 1.1-1.8 0.2-3.9 2-5 1.8-1 3.1-7.9 5.3-7.9 3.7 0 3.7 0.9 7.3 0.9 3.7 0 3.7 6.7 7.3 6.7 3.7 0 3.7-1.8 7.3-1.8 3.7 0 3.7-0.6 7.3-0.6 3.7 0 3.7-7.8 7.3-7.8h7.3c3.7 0 3.7 4.7 7.3 4.7 3.7 0 3.7-1.1 7.3-1.1 3.7 0 3.7 11.6 7.3 11.6 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-12.9 7.3-12.9 3.7 0 3.7 10.9 7.3 10.9 3.7 0 3.7 1.3 7.3 1.3 3.7 0 3.7-8.7 7.3-8.7 3.7 0 3.7 11.5 7.3 11.5 3.7 0 3.7-1.4 7.3-1.4 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-5.8 7.3-5.8 3.7 0 3.7-1.3 7.3-1.3 3.7 0 3.7 6.6 7.3 6.6s3.7-9.3 7.3-9.3c3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7 8.5 7.3 8.5 3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7-1.5 7.3-1.5 3.7 0 3.7 1.6 7.3 1.6s3.7-5.1 7.3-5.1c2.2 0 0.6 9.6 2.4 10.7s4.1-2 5.1-0.1c1 1.8 10.3 2.2 10.3 4.3 0 3.4-10.7 3.4-10.7 6.8s1.2 3.4 1.2 6.8 1.9 3.4 1.9 6.8c0 2.2 7.2 7.7 6.2 9.5-1.1 1.8-12.3-6.5-14.1-5.5-1.7 0.9-0.1 6.2-2.2 6.2z"
+                                                fill="transparent" stroke="#fff"></path>
+                                            <path class="voltage line-2"
+                                                d="m216.3 52.1c-3 0-3-0.5-6-0.5s-3 3-6 3-3-2-6-2-3 1.6-6 1.6-3-0.4-6-0.4-3-1.2-6-1.2-3 3.4-6 3.4-3-2.2-6-2.2-3-3.4-6-3.4-3-0.5-6-0.5-3 1.4-6 1.4-3 4.8-6 4.8-3-5.5-6-5.5-3 2-6 2-3 2-6 2-3 1.6-6 1.6-3-4.4-6-4.4-3-0.2-6-0.2-3 1-6 1-3 3.1-6 3.1-3-4.9-6-4.9-3 1.5-6 1.5-3 1.6-6 1.6-3-1.3-6-1.3-3 3.7-6 3.7-3-6.4-6-6.4-3 2.5-6 2.5h-6c-3 0-3-0.6-6-0.6s-3-1.4-6-1.4-3 0.9-6 0.9-3 4.3-6 4.3-3-3.5-6-3.5c-2.2 0-3.4-1.3-5.2-2.3-1.8-1.1-3.6-1.5-4.6-3.3s-4.4-3.5-4.4-5.7c0-3.4 0.4-3.4 0.4-6.8s2.9-3.4 2.9-6.8-0.8-3.4-0.8-6.8c0-2.2 0.3-4.2 1.3-5.9 1.1-1.8 0.8-6.2 2.6-7.3 1.8-1 5.5-2 7.7-2 3 0 3 2 6 2s3-0.5 6-0.5 3 5.1 6 5.1 3-1.1 6-1.1 3-5.6 6-5.6 3 4.8 6 4.8 3 0.6 6 0.6 3-3.8 6-3.8 3 5.1 6 5.1 3-0.6 6-0.6 3-1.2 6-1.2 3-2.6 6-2.6 3-0.6 6-0.6 3 2.9 6 2.9 3-4.1 6-4.1 3 0.1 6 0.1 3 3.7 6 3.7 3 0.1 6 0.1 3-0.6 6-0.6 3 0.7 6 0.7 3-2.2 6-2.2 3 4.4 6 4.4 3-1.7 6-1.7 3-4 6-4 3 4.7 6 4.7 3-0.5 6-0.5 3-0.8 6-0.8 3-3.8 6-3.8 3 6.3 6 6.3 3-4.8 6-4.8 3 1.9 6 1.9 3-1.9 6-1.9 3 1.3 6 1.3c2.2 0 5-0.5 6.7 0.5 1.8 1.1 2.4 4 3.5 5.8 1 1.8 0.3 3.7 0.3 5.9 0 3.4 3.4 3.4 3.4 6.8s-3.3 3.4-3.3 6.8 4 3.4 4 6.8c0 2.2-6 2.7-7 4.4-1.1 1.8 1.1 6.7-0.7 7.7-1.6 0.8-4.7-1.1-6.8-1.1z"
+                                                fill="transparent" stroke="#fff"></path>
+                                        </svg>
+                                        <div class="dots">
+                                            <div class="dot dot-1"></div>
+                                            <div class="dot dot-2"></div>
+                                            <div class="dot dot-3"></div>
+                                            <div class="dot dot-4"></div>
+                                            <div class="dot dot-5"></div>
+                                        </div>
+
+                                    </div>
+                                    <div class="voltage-button">
+                                        <a href="" class="tertiary-btn primary-btn">Details</a>
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
+                                            viewBox="0 0 234.6 61.3" preserveAspectRatio="none" xml:space="preserve">
+
+                                            <filter id="glow">
+                                                <feGaussianBlur class="blur" result="coloredBlur" stdDeviation="2">
+                                                </feGaussianBlur>
+                                                <feTurbulence type="fractalNoise" baseFrequency="0.075" numOctaves="0.3"
+                                                    result="turbulence"></feTurbulence>
+                                                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="30"
+                                                    xChannelSelector="R" yChannelSelector="G" result="displace">
+                                                </feDisplacementMap>
+                                                <feMerge>
+                                                    <feMergeNode in="coloredBlur"></feMergeNode>
+                                                    <feMergeNode in="coloredBlur"></feMergeNode>
+                                                    <feMergeNode in="coloredBlur"></feMergeNode>
+                                                    <feMergeNode in="displace"></feMergeNode>
+                                                    <feMergeNode in="SourceGraphic"></feMergeNode>
+                                                </feMerge>
+                                            </filter>
+                                            <path class="voltage line-1"
+                                                d="m216.3 51.2c-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 6.8-7.3 6.8-3.7 0-3.7-4.6-7.3-4.6-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-0.9-7.3-0.9-3.7 0-3.7-2.7-7.3-2.7-3.7 0-3.7 7.8-7.3 7.8-3.7 0-3.7-4.9-7.3-4.9-3.7 0-3.7-7.8-7.3-7.8-3.7 0-3.7-1.1-7.3-1.1-3.7 0-3.7 3.1-7.3 3.1-3.7 0-3.7 10.9-7.3 10.9-3.7 0-3.7-12.5-7.3-12.5-3.7 0-3.7 4.6-7.3 4.6-3.7 0-3.7 4.5-7.3 4.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-10-7.3-10-3.7 0-3.7-0.4-7.3-0.4-3.7 0-3.7 2.3-7.3 2.3-3.7 0-3.7 7.1-7.3 7.1-3.7 0-3.7-11.2-7.3-11.2-3.7 0-3.7 3.5-7.3 3.5-3.7 0-3.7 3.6-7.3 3.6-3.7 0-3.7-2.9-7.3-2.9-3.7 0-3.7 8.4-7.3 8.4-3.7 0-3.7-14.6-7.3-14.6-3.7 0-3.7 5.8-7.3 5.8-2.2 0-3.8-0.4-5.5-1.5-1.8-1.1-1.8-2.9-2.9-4.8-1-1.8 1.9-2.7 1.9-4.8 0-3.4-2.1-3.4-2.1-6.8s-9.9-3.4-9.9-6.8 8-3.4 8-6.8c0-2.2 2.1-2.4 3.1-4.2 1.1-1.8 0.2-3.9 2-5 1.8-1 3.1-7.9 5.3-7.9 3.7 0 3.7 0.9 7.3 0.9 3.7 0 3.7 6.7 7.3 6.7 3.7 0 3.7-1.8 7.3-1.8 3.7 0 3.7-0.6 7.3-0.6 3.7 0 3.7-7.8 7.3-7.8h7.3c3.7 0 3.7 4.7 7.3 4.7 3.7 0 3.7-1.1 7.3-1.1 3.7 0 3.7 11.6 7.3 11.6 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-12.9 7.3-12.9 3.7 0 3.7 10.9 7.3 10.9 3.7 0 3.7 1.3 7.3 1.3 3.7 0 3.7-8.7 7.3-8.7 3.7 0 3.7 11.5 7.3 11.5 3.7 0 3.7-1.4 7.3-1.4 3.7 0 3.7-2.6 7.3-2.6 3.7 0 3.7-5.8 7.3-5.8 3.7 0 3.7-1.3 7.3-1.3 3.7 0 3.7 6.6 7.3 6.6s3.7-9.3 7.3-9.3c3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7 8.5 7.3 8.5 3.7 0 3.7 0.2 7.3 0.2 3.7 0 3.7-1.5 7.3-1.5 3.7 0 3.7 1.6 7.3 1.6s3.7-5.1 7.3-5.1c2.2 0 0.6 9.6 2.4 10.7s4.1-2 5.1-0.1c1 1.8 10.3 2.2 10.3 4.3 0 3.4-10.7 3.4-10.7 6.8s1.2 3.4 1.2 6.8 1.9 3.4 1.9 6.8c0 2.2 7.2 7.7 6.2 9.5-1.1 1.8-12.3-6.5-14.1-5.5-1.7 0.9-0.1 6.2-2.2 6.2z"
+                                                fill="transparent" stroke="#fff"></path>
+                                            <path class="voltage line-2"
+                                                d="m216.3 52.1c-3 0-3-0.5-6-0.5s-3 3-6 3-3-2-6-2-3 1.6-6 1.6-3-0.4-6-0.4-3-1.2-6-1.2-3 3.4-6 3.4-3-2.2-6-2.2-3-3.4-6-3.4-3-0.5-6-0.5-3 1.4-6 1.4-3 4.8-6 4.8-3-5.5-6-5.5-3 2-6 2-3 2-6 2-3 1.6-6 1.6-3-4.4-6-4.4-3-0.2-6-0.2-3 1-6 1-3 3.1-6 3.1-3-4.9-6-4.9-3 1.5-6 1.5-3 1.6-6 1.6-3-1.3-6-1.3-3 3.7-6 3.7-3-6.4-6-6.4-3 2.5-6 2.5h-6c-3 0-3-0.6-6-0.6s-3-1.4-6-1.4-3 0.9-6 0.9-3 4.3-6 4.3-3-3.5-6-3.5c-2.2 0-3.4-1.3-5.2-2.3-1.8-1.1-3.6-1.5-4.6-3.3s-4.4-3.5-4.4-5.7c0-3.4 0.4-3.4 0.4-6.8s2.9-3.4 2.9-6.8-0.8-3.4-0.8-6.8c0-2.2 0.3-4.2 1.3-5.9 1.1-1.8 0.8-6.2 2.6-7.3 1.8-1 5.5-2 7.7-2 3 0 3 2 6 2s3-0.5 6-0.5 3 5.1 6 5.1 3-1.1 6-1.1 3-5.6 6-5.6 3 4.8 6 4.8 3 0.6 6 0.6 3-3.8 6-3.8 3 5.1 6 5.1 3-0.6 6-0.6 3-1.2 6-1.2 3-2.6 6-2.6 3-0.6 6-0.6 3 2.9 6 2.9 3-4.1 6-4.1 3 0.1 6 0.1 3 3.7 6 3.7 3 0.1 6 0.1 3-0.6 6-0.6 3 0.7 6 0.7 3-2.2 6-2.2 3 4.4 6 4.4 3-1.7 6-1.7 3-4 6-4 3 4.7 6 4.7 3-0.5 6-0.5 3-0.8 6-0.8 3-3.8 6-3.8 3 6.3 6 6.3 3-4.8 6-4.8 3 1.9 6 1.9 3-1.9 6-1.9 3 1.3 6 1.3c2.2 0 5-0.5 6.7 0.5 1.8 1.1 2.4 4 3.5 5.8 1 1.8 0.3 3.7 0.3 5.9 0 3.4 3.4 3.4 3.4 6.8s-3.3 3.4-3.3 6.8 4 3.4 4 6.8c0 2.2-6 2.7-7 4.4-1.1 1.8 1.1 6.7-0.7 7.7-1.6 0.8-4.7-1.1-6.8-1.1z"
+                                                fill="transparent" stroke="#fff"></path>
+                                        </svg>
+                                        <div class="dots">
+                                            <div class="dot dot-1"></div>
+                                            <div class="dot dot-2"></div>
+                                            <div class="dot dot-3"></div>
+                                            <div class="dot dot-4"></div>
+                                            <div class="dot dot-5"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-4">
+                            <div class="bnr-img">
+                                <img class="blob-bg" src="./assets/apebackgrooundBG.png" alt="" />
+                                <img class="ape-img" src="./assets/ape-bg.png" alt="" />
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-4">
+                            <div class="stats-container">
+                                <div class="stat-box">
+                                    <h2 class="count" data-target="78000">0</h2>
+                                    <p class="stats-name">Active user</p>
+                                </div>
+                                <div class="divider"></div>
+                                <div class="stat-box">
+                                    <h2 class="count" data-target="27000">0</h2>
+                                    <p class="stats-name">Artist</p>
+                                </div>
+                                <div class="divider"></div>
+                                <div class="stat-box">
+                                    <h2 class="count" data-target="44000">0</h2>
+                                    <p class="stats-name">Collectors</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Auction Section -->
+            <section class="actn-sec">
+                <div class="container actn-container">
+                    <div class="row actn-row">
+                        <div class="col-12 col-xl-4">
+                            <div class="actn-hdr">
+                                <h2 class="title-2">
+                                    Trending
+                                    <span class="title2-span">Auctions</span>
+                                </h2>
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-4">
+                            <div class="actn-para">
+                                <p class="para para-2">
+                                    Buy and sell NFTs from the world’s top artists. More than
+                                    10,000 premium digital
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-4">
+                            <div class="button-container">
+                                <button class="button-3d btn-prev">
+                                    <div class="button-top">
+                                        <span class="material-icons">❮</span>
+                                    </div>
+                                    <div class="button-bottom"></div>
+                                    <div class="button-base"></div>
+                                </button>
+                                <button class="button-3d btn-next">
+                                    <div class="button-top">
+                                        <span class="material-icons">❯</span>
+                                    </div>
+                                    <div class="button-bottom"></div>
+                                    <div class="button-base"></div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper swiper1">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="slider-cntn">
+                                    <div class="slide-img">
+                                        <img src="./assets/1.png" alt="" />
+                                    </div>
+                                    <div class="card-name">
+                                        <span class="cardSpan-1"> Collection </span>
+                                        <span class="cardSpan-2">Go Easy</span>
+                                    </div>
+                                    <div class="card-price">
+                                        <span class="price-hdr">Price
+                                            <span class="price-tag">0.0046 ETH</span>
+                                        </span>
+
+                                        <span class="price-hdr">Owners
+                                            <span class="price-tag">10K</span>
+                                        </span>
+                                    </div>
+                                    <button class="bid-btn">bid now</button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slider-cntn">
+                                    <div class="slide-img">
+                                        <img src="./assets/2.png" alt="" />
+                                    </div>
+                                    <div class="card-name">
+                                        <span class="cardSpan-1"> Collection </span>
+                                        <span class="cardSpan-2">Arbinatus</span>
+                                    </div>
+                                    <div class="card-price">
+                                        <span class="price-hdr">Price
+                                            <span class="price-tag">0.076 ETH</span>
+                                        </span>
+
+                                        <span class="price-hdr">Owners
+                                            <span class="price-tag">786k</span>
+                                        </span>
+                                    </div>
+                                    <button class="bid-btn">bid now</button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slider-cntn">
+                                    <div class="slide-img">
+                                        <img src="./assets/3.png" alt="" />
+                                    </div>
+                                    <div class="card-name">
+                                        <span class="cardSpan-1"> Collection </span>
+                                        <span class="cardSpan-2">GW00NS</span>
+                                    </div>
+                                    <div class="card-price">
+                                        <span class="price-hdr">Price
+                                            <span class="price-tag">0.0654 ETH</span>
+                                        </span>
+
+                                        <span class="price-hdr">Owners
+                                            <span class="price-tag">300K</span>
+                                        </span>
+                                    </div>
+                                    <button class="bid-btn">bid now</button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slider-cntn">
+                                    <div class="slide-img">
+                                        <img src="./assets/1.png" alt="" />
+                                    </div>
+                                    <div class="card-name">
+                                        <span class="cardSpan-1"> Collection </span>
+                                        <span class="cardSpan-2">Go Easy</span>
+                                    </div>
+                                    <div class="card-price">
+                                        <span class="price-hdr">Price
+                                            <span class="price-tag">0.0046 ETH</span>
+                                        </span>
+
+                                        <span class="price-hdr">Owners
+                                            <span class="price-tag">10K</span>
+                                        </span>
+                                    </div>
+                                    <button class="bid-btn">bid now</button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slider-cntn">
+                                    <div class="slide-img">
+                                        <img src="./assets/2.png" alt="" />
+                                    </div>
+                                    <div class="card-name">
+                                        <span class="cardSpan-1"> Collection </span>
+                                        <span class="cardSpan-2">Arbinatus</span>
+                                    </div>
+                                    <div class="card-price">
+                                        <span class="price-hdr">Price
+                                            <span class="price-tag">0.076 ETH</span>
+                                        </span>
+
+                                        <span class="price-hdr">Owners
+                                            <span class="price-tag">786k</span>
+                                        </span>
+                                    </div>
+                                    <button class="bid-btn">bid now</button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="slider-cntn">
+                                    <div class="slide-img">
+                                        <img src="./assets/3.png" alt="" />
+                                    </div>
+                                    <div class="card-name">
+                                        <span class="cardSpan-1"> Collection </span>
+                                        <span class="cardSpan-2">GW00NS</span>
+                                    </div>
+                                    <div class="card-price">
+                                        <span class="price-hdr">Price
+                                            <span class="price-tag">0.0654 ETH</span>
+                                        </span>
+
+                                        <span class="price-hdr">Owners
+                                            <span class="price-tag">300K</span>
+                                        </span>
+                                    </div>
+                                    <button class="bid-btn">bid now</button>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Advertisement Section -->
+            <section class="ad-sec">
+                <div class="container">
+                    <div class="marquee">
+                        <div class="marquee__inner">
+                            <div class="marquee__group">
+                                <img src="./assets/Ad-img1.png" alt="" class="adv-list1" />
+                                <img src="./assets/Ad-img2.png" alt="" class="adv-list2" /><img
+                                    src="./assets/Ad-img3.png" alt="" class="adv-list3" />
+                                <img src="./assets/Ad-img4.png" alt="" class="adv-list4" /><img
+                                    src="./assets/Ad-img5.png" alt="" class="adv-list5" />
+                            </div>
+
+                            <div class="marquee__group">
+                                <img src="./assets/Ad-img1.png" alt="" class="adv-list1" />
+                                <img src="./assets/Ad-img2.png" alt="" class="adv-list2" /><img
+                                    src="./assets/Ad-img3.png" alt="" class="adv-list3" />
+                                <img src="./assets/Ad-img4.png" alt="" class="adv-list4" /><img
+                                    src="./assets/Ad-img5.png" alt="" class="adv-list5" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sell Section -->
+            <section class="sell-sec">
+                <div class="container sell-container">
+                    <div class="row sell-row">
+                        <div class="col-12 col-xl-4">
+                            <div class="sell-cntn">
+                                <h2 class="title-2 sell-title">Create and sell your NFTs</h2>
+                                <p class="para sell-para">
+                                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                                    do eiusmod tempor incididunt ut labore et dolore magna aliqua
+                                </p>
+                                <a href="" class="bid-btn sell-btn"> Learn More </a>
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-8">
+                            <div class="sell-step">
+                                <div class="row">
+                                    <div class="col-12 col-sm-6">
+                                        <div class="step-box text-center">
+                                            <div class="step-icon">
+                                                <img src="./assets/Sell-img1.png" alt="" />
+                                            </div>
+                                            <h3 class="title-3">Set up Your Wallet</h3>
+                                            <p class="para card-para">
+                                                "Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                elit, sed do eiusmod tempor incididunt ut labore et
+                                                dolore magna aliqua
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <div class="step-box text-center">
+                                            <div class="step-icon">
+                                                <img src="./assets/Sell-img2.png" alt="" />
+                                            </div>
+                                            <h3 class="title-3">Buy Your Collection</h3>
+                                            <p class="para card-para">
+                                                "Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                elit, sed do eiusmod tempor incididunt ut labore et
+                                                dolore magna aliqua
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <div class="step-box text-center ">
+                                            <div class="step-icon">
+                                                <img src="./assets/Sell-img3.png" alt="" />
+                                            </div>
+                                            <h3 class="title-3">Sell Your NFTs</h3>
+                                            <p class="para card-para">
+                                                "Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                elit, sed do eiusmod tempor incididunt ut labore et
+                                                dolore magna aliqua
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <div class="step-box text-center ">
+                                            <div class="step-icon">
+                                                <img src="./assets/Sell-img4.png" alt="" />
+                                            </div>
+                                            <h3 class="title-3">Add Your NFTs</h3>
+                                            <p class="para card-para">
+                                                "Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                elit, sed do eiusmod tempor incididunt ut labore et
+                                                dolore magna aliqua
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Artist Section -->
+            <section class="artst-sec">
+                <div class="container artst-container">
+                    <div class="row actn-row">
+                        <div class="col-12 col-lg-4">
+                            <div class="actn-hdr">
+                                <h2 class="title-2">
+                                    Most Popular
+                                    <span class="title2-span">Artists</span>
+                                </h2>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <div class="actn-para">
+                                <p class="para para-2">
+                                    Find the best creators of the week, ranked creators,
+                                    Filtered by creators popularity by artworks
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <div class="button-container">
+                                <button class="button-3d btn-prev2">
+                                    <div class="button-top">
+                                        <span class="material-icons">❮</span>
+                                    </div>
+                                    <div class="button-bottom"></div>
+                                    <div class="button-base"></div>
+                                </button>
+                                <button class="button-3d btn-next2">
+                                    <div class="button-top">
+                                        <span class="material-icons">❯</span>
+                                    </div>
+                                    <div class="button-bottom"></div>
+                                    <div class="button-base"></div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="art-card">
+                                    <div class="artCard-img">
+                                        <img src="./assets/Art-card-bg1.png" alt="">
+                                    </div>
+                                    <div class="art-profile">
+                                        <img src="./assets/Art-card-img1.png" alt="">
+                                    </div>
+                                    <div class="artName">
+                                        <h3 class="artCard-title">
+                                            Jimmy Paige
+                                        </h3>
+                                        <p class="artTitle">
+                                            3D illustrator
+                                        </p>
+                                    </div>
+                                    <div class="following">
+                                        <span class="flw-hdr">
+                                            80k
+                                            <span class="flwName">
+                                                Followers
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            32
+                                            <span class="flwName">
+                                                Posts
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            32
+                                            <span class="flwName">
+                                                Following
+                                            </span>
+                                        </span>
+                                    </div>
+                                    <button class="artCard-btn">
+                                        Follow
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="art-card">
+
+                                    <div class="artCard-img">
+                                        <img src="./assets/Art-card-bg2.png" alt="">
+                                    </div>
+                                    <div class="art-profile">
+                                        <img src="./assets/Art-card-img2.png" alt="">
+                                    </div>
+                                    <div class="artName">
+                                        <h3 class="artCard-title">
+                                            Kurt Cobain
+                                        </h3>
+                                        <p class="artTitle">
+                                            Artist
+                                        </p>
+                                    </div>
+                                    <div class="following">
+                                        <span class="flw-hdr">
+                                            200K
+                                            <span class="flwName">
+                                                Followers
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            50
+                                            <span class="flwName">
+                                                Posts
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            90
+                                            <span class="flwName">
+                                                Following
+                                            </span>
+                                        </span>
+                                    </div>
+                                    <button class="artCard-btn" data-bs-target="Followed">
+                                        Follow
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="art-card">
+                                    <div class="artCard-img">
+                                        <img src="./assets/Art-card-bg3.png" alt="">
+                                    </div>
+                                    <div class="art-profile">
+                                        <img src="./assets/Art-card-img3.png" alt="">
+                                    </div>
+                                    <div class="artName">
+                                        <h3 class="artCard-title">
+                                            Kevin Hart
+                                        </h3>
+                                        <p class="artTitle">
+                                            Doodle Artist
+                                        </p>
+                                    </div>
+                                    <div class="following">
+                                        <span class="flw-hdr">
+                                            120k
+                                            <span class="flwName">
+                                                Followers
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            87
+                                            <span class="flwName">
+                                                Posts
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            25
+                                            <span class="flwName">
+                                                Following
+                                            </span>
+                                        </span>
+                                    </div>
+                                    <button class="artCard-btn" data-bs-target="Followed">
+                                        Follow
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="art-card">
+                                    <div class="artCard-img">
+                                        <img src="./assets/Art-card-bg4.png" alt="">
+                                    </div>
+                                    <div class="art-profile">
+                                        <img src="./assets/Art-card-img4.png" alt="">
+                                    </div>
+                                    <div class="artName">
+                                        <h3 class="artCard-title">
+                                            Florence Pugh
+                                        </h3>
+                                        <p class="artTitle">
+                                            Digital Artist
+                                        </p>
+                                    </div>
+                                    <div class="following">
+                                        <span class="flw-hdr">
+                                            1m
+                                            <span class="flwName">
+                                                Followers
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            200
+                                            <span class="flwName">
+                                                Posts
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            55
+                                            <span class="flwName">
+                                                Following
+                                            </span>
+                                        </span>
+                                    </div>
+                                    <button class="artCard-btn" data-bs-target="Followed">
+                                        Follow
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="art-card">
+                                    <div class="artCard-img">
+                                        <img src="./assets/Art-card-bg1.png" alt="">
+                                    </div>
+                                    <div class="art-profile">
+                                        <img src="./assets/Art-card-img1.png" alt="">
+                                    </div>
+                                    <div class="artName">
+                                        <h3 class="artCard-title">
+                                            Jimmy Paige
+                                        </h3>
+                                        <p class="artTitle">
+                                            3D illustrator
+                                        </p>
+                                    </div>
+                                    <div class="following">
+                                        <span class="flw-hdr">
+                                            80k
+                                            <span class="flwName">
+                                                Followers
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            32
+                                            <span class="flwName">
+                                                Posts
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            32
+                                            <span class="flwName">
+                                                Following
+                                            </span>
+                                        </span>
+                                    </div>
+                                    <button class="artCard-btn">
+                                        Follow
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="art-card">
+
+                                    <div class="artCard-img">
+                                        <img src="./assets/Art-card-bg2.png" alt="">
+                                    </div>
+                                    <div class="art-profile">
+                                        <img src="./assets/Art-card-img2.png" alt="">
+                                    </div>
+                                    <div class="artName">
+                                        <h3 class="artCard-title">
+                                            Kurt Cobain
+                                        </h3>
+                                        <p class="artTitle">
+                                            Artist
+                                        </p>
+                                    </div>
+                                    <div class="following">
+                                        <span class="flw-hdr">
+                                            200K
+                                            <span class="flwName">
+                                                Followers
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            50
+                                            <span class="flwName">
+                                                Posts
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            90
+                                            <span class="flwName">
+                                                Following
+                                            </span>
+                                        </span>
+                                    </div>
+                                    <button class="artCard-btn" data-bs-target="Followed">
+                                        Follow
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="art-card">
+                                    <div class="artCard-img">
+                                        <img src="./assets/Art-card-bg3.png" alt="">
+                                    </div>
+                                    <div class="art-profile">
+                                        <img src="./assets/Art-card-img3.png" alt="">
+                                    </div>
+                                    <div class="artName">
+                                        <h3 class="artCard-title">
+                                            Kevin Hart
+                                        </h3>
+                                        <p class="artTitle">
+                                            Doodle Artist
+                                        </p>
+                                    </div>
+                                    <div class="following">
+                                        <span class="flw-hdr">
+                                            120k
+                                            <span class="flwName">
+                                                Followers
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            87
+                                            <span class="flwName">
+                                                Posts
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            25
+                                            <span class="flwName">
+                                                Following
+                                            </span>
+                                        </span>
+                                    </div>
+                                    <button class="artCard-btn" data-bs-target="Followed">
+                                        Follow
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="art-card">
+                                    <div class="artCard-img">
+                                        <img src="./assets/Art-card-bg4.png" alt="">
+                                    </div>
+                                    <div class="art-profile">
+                                        <img src="./assets/Art-card-img4.png" alt="">
+                                    </div>
+                                    <div class="artName">
+                                        <h3 class="artCard-title">
+                                            Florence Pugh
+                                        </h3>
+                                        <p class="artTitle">
+                                            Digital Artist
+                                        </p>
+                                    </div>
+                                    <div class="following">
+                                        <span class="flw-hdr">
+                                            1m
+                                            <span class="flwName">
+                                                Followers
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            200
+                                            <span class="flwName">
+                                                Posts
+                                            </span>
+                                        </span>
+                                        <span class="flw-hdr">
+                                            55
+                                            <span class="flwName">
+                                                Following
+                                            </span>
+                                        </span>
+                                    </div>
+                                    <button class="artCard-btn" data-bs-target="Followed">
+                                        Follow
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                    <div class="row news align-items-center m-auto">
+                        <div class="col-12 col-md-8">
+                            <div class="news-cntn">
+                                <h2 class="title-4">Subscribe Our Newsletters</h2>
+                                <p>
+                                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt
+                                    ut
+                                    labore et dolore magna aliqua
+                                </p>
+                                <div class="emailInput-group">
+                                    <input type="email" class="input" id="Email" name="Email"
+                                        placeholder="Enter your email ...">
+                                    <input class="button--submit" value="Subscribe" type="submit">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="news-img">
+                                <img src="./assets/Form-img.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="ftr-sec">
             <div class="container">
-                <div class="marquee">
-                    <div class="marquee__inner">
-                        <div class="marquee__group">
-                            <img src="./assets/Ad-img1.png" alt="" class="adv-list1" />
-                            <img src="./assets/Ad-img2.png" alt="" class="adv-list2" /><img src="./assets/Ad-img3.png"
-                                alt="" class="adv-list3" />
-                            <img src="./assets/Ad-img4.png" alt="" class="adv-list4" /><img src="./assets/Ad-img5.png"
-                                alt="" class="adv-list5" />
-                        </div>
-
-                        <div class="marquee__group">
-                            <img src="./assets/Ad-img1.png" alt="" class="adv-list1" />
-                            <img src="./assets/Ad-img2.png" alt="" class="adv-list2" /><img src="./assets/Ad-img3.png"
-                                alt="" class="adv-list3" />
-                            <img src="./assets/Ad-img4.png" alt="" class="adv-list4" /><img src="./assets/Ad-img5.png"
-                                alt="" class="adv-list5" />
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="sell-sec">
-            <div class="container sell-container">
-                <div class="row sell-row">
-                    <div class="col-12 col-md-4">
-                        <div class="sell-cntn">
-                            <h2 class="title-2 sell-title">Create and sell your NFTs</h2>
-                            <p class="para sell-para">
-                                "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                                do eiusmod tempor incididunt ut labore et dolore magna aliqua
+                <div class="row align-items-center">
+                    <div class="col-12 col-xl-4 col-md-6">
+                        <div class="ftr-cntn">
+                            <div class="ftr-logo">
+                                <img src="./assets/logo.png" alt="">
+                            </div>
+                            <p>
+                                Join the Community
                             </p>
-                            <a href="" class="bid-btn sell-btn"> Learn More </a>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-8">
-                        <div class="sell-step">
-                            <div class="row">
-                                <div class="col-12 col-sm-6">
-                                    <div class="step-box text-center">
-                                        <div class="step-icon">
-                                            <img src="./assets/Sell-img1.png" alt="" />
-                                        </div>
-                                        <h3 class="title-3">Set up Your Wallet</h3>
-                                        <p class="para card-para">
-                                            "Lorem ipsum dolor sit amet, consectetur adipiscing
-                                            elit, sed do eiusmod tempor incididunt ut labore et
-                                            dolore magna aliqua
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="col-12 col-sm-6">
-                                    <div class="step-box text-center">
-                                        <div class="step-icon">
-                                            <img src="./assets/Sell-img2.png" alt="" />
-                                        </div>
-                                        <h3 class="title-3">Buy Your Collection</h3>
-                                        <p class="para card-para">
-                                            "Lorem ipsum dolor sit amet, consectetur adipiscing
-                                            elit, sed do eiusmod tempor incididunt ut labore et
-                                            dolore magna aliqua
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="col-12 col-sm-6">
-                                    <div class="step-box text-center step-box-btm">
-                                        <div class="step-icon">
-                                            <img src="./assets/Sell-img3.png" alt="" />
-                                        </div>
-                                        <h3 class="title-3">Sell Your NFTs</h3>
-                                        <p class="para card-para">
-                                            "Lorem ipsum dolor sit amet, consectetur adipiscing
-                                            elit, sed do eiusmod tempor incididunt ut labore et
-                                            dolore magna aliqua
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="col-12 col-sm-6">
-                                    <div class="step-box text-center step-box-btm">
-                                        <div class="step-icon">
-                                            <img src="./assets/Sell-img4.png" alt="" />
-                                        </div>
-                                        <h3 class="title-3">Add Your NFTs</h3>
-                                        <p class="para card-para">
-                                            "Lorem ipsum dolor sit amet, consectetur adipiscing
-                                            elit, sed do eiusmod tempor incididunt ut labore et
-                                            dolore magna aliqua
-                                        </p>
-                                    </div>
-                                </div>
+                            <ul class="ftrSocial-list d-flex align-items-center">
+                                <li class="ftrList-item">
+                                    <a href="" class="ftr-link">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </a>
+                                </li>
+                                <li class="ftrList-item">
+                                    <a href="" class="ftr-link">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                </li>
+                                <li class="ftrList-item">
+                                    <a href="" class="ftr-link">
+                                        <i class="fa-brands fa-facebook"></i>
+                                    </a>
+                                </li>
+                                <li class="ftrList-item">
+                                    <a href="" class="ftr-link">
+                                        <i class="fa-brands fa-youtube"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                            <div class="ftr-joiningBox">
+                                <a class="ftr-invite">
+                                    Find a collector
+                                </a>
+                            </div>
+                            <div class="ftr-joiningBox">
+                                <a class="ftr-invite">
+                                    Invite a friend
+                                </a>
+                            </div>
+                            <div class="ftr-store d-flex align-items-center">
+                                <a href="" class="play-store">
+                                    <img src="./assets/playstore.png" alt="">
+                                </a>
+                                <a href="" class="play-store">
+                                    <img src="./assets/appstore.png" alt="">
+                                </a>
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Artist Section -->
-
-        <section class="artst-sec">
-            <div class="container artst-container">
-                <div class="row actn-row">
-                    <div class="col">
-                        <div class="actn-hdr">
-                            <h2 class="title-2">
-                                Most Popular
-                                <span class="title2-span">Artists</span>
-                            </h2>
+                    <div class="col-12 col-xl-3 col-md-6">
+                        <div class="ftr-cntn2">
+                            <p>Support</p>
+                            <ul class="ftr-list">
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Status</a>
+                                </li>
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Help</a>
+                                </li>
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Developers</a>
+                                </li>
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">How do I withdraw?</a>
+                                </li>
+                            </ul>
                         </div>
                     </div>
-                    <div class="col">
-                        <div class="actn-para">
-                            <p class="para para-2">
-                                Find the best creators of the week, ranked creators,
-                                Filtered by creators popularity by artworks
-                            </p>
+                    <div class="col-12 col-xl-3 col-md-6">
+                        <div class="ftr-cntn2">
+                            <p>About</p>
+                            <ul class="ftr-list">
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Blog</a>
+                                </li>
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Press</a>
+                                </li>
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Community</a>
+                                </li>
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">How do I withdraw?</a>
+                                </li>
+                            </ul>
                         </div>
                     </div>
-                    <div class="col">
-                        <div class="button-container">
-                            <button class="button-3d btn-prev2">
-                                <div class="button-top">
-                                    <span class="material-icons">❮</span>
-                                </div>
-                                <div class="button-bottom"></div>
-                                <div class="button-base"></div>
-                            </button>
-                            <button class="button-3d btn-next2">
-                                <div class="button-top">
-                                    <span class="material-icons">❯</span>
-                                </div>
-                                <div class="button-bottom"></div>
-                                <div class="button-base"></div>
-                            </button>
+                    <div class="col-12 col-xl-2 col-md-6">
+                        <div class="ftr-cntn2">
+                            <p>Legal</p>
+                            <ul class="ftr-list">
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Terms</a>
+                                </li>
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Privacy</a>
+                                </li>
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Fast Break Rules</a>
+                                </li>
+                                <li class="ftr-item">
+                                    <a href="" class="ftr-invite">Code of Conduct</a>
+                                </li>
+                            </ul>
                         </div>
-                    </div>
-                </div>
-                <div class="mySwiper">
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide art-card">
-
-                            <div class="artCard-img">
-                                <img src="./assets/Art-card-bg1.png" alt="">
-                            </div>
-                            <div class="art-profile">
-                                <img src="./assets/Art-card-img1.png" alt="">
-                            </div>
-                            <div class="artName">
-                                <h3 class="artCard-title">
-                                    Jimmy Paige
-                                </h3>
-                                <p class="artTitle">
-                                    3D illustrator
-                                </p>
-                            </div>
-                            <div class="following">
-                                <span class="flw-hdr">
-                                    80k
-                                    <span class="flwName">
-                                        Followers
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    32
-                                    <span class="flwName">
-                                        Posts
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    32
-                                    <span class="flwName">
-                                        Following
-                                    </span>
-                                </span>
-                            </div>
-                            <button class="artCard-btn">
-                                Follow
-                            </button>
-                        </div>
-                        <div class="swiper-slide art-card">
-
-                            <div class="artCard-img">
-                                <img src="./assets/Art-card-bg2.png" alt="">
-                            </div>
-                            <div class="art-profile">
-                                <img src="./assets/Art-card-img2.png" alt="">
-                            </div>
-                            <div class="artName">
-                                <h3 class="artCard-title">
-                                    Kurt Cobain
-                                </h3>
-                                <p class="artTitle">
-                                    Artist
-                                </p>
-                            </div>
-                            <div class="following">
-                                <span class="flw-hdr">
-                                    200K
-                                    <span class="flwName">
-                                        Followers
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    50
-                                    <span class="flwName">
-                                        Posts
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    90
-                                    <span class="flwName">
-                                        Following
-                                    </span>
-                                </span>
-                            </div>
-                            <button class="artCard-btn" data-bs-target="Followed">
-                                Follow
-                            </button>
-                        </div>
-                        <div class="swiper-slide art-card">
-
-                            <div class="artCard-img">
-                                <img src="./assets/Art-card-bg3.png" alt="">
-                            </div>
-                            <div class="art-profile">
-                                <img src="./assets/Art-card-img3.png" alt="">
-                            </div>
-                            <div class="artName">
-                                <h3 class="artCard-title">
-                                    Kevin Hart
-                                </h3>
-                                <p class="artTitle">
-                                    Doodle Artist
-                                </p>
-                            </div>
-                            <div class="following">
-                                <span class="flw-hdr">
-                                    120k
-                                    <span class="flwName">
-                                        Followers
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    87
-                                    <span class="flwName">
-                                        Posts
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    25
-                                    <span class="flwName">
-                                        Following
-                                    </span>
-                                </span>
-                            </div>
-                            <button class="artCard-btn" data-bs-target="Followed">
-                                Follow
-                            </button>
-                        </div>
-                        <div class="swiper-slide art-card">
-
-                            <div class="artCard-img">
-                                <img src="./assets/Art-card-bg4.png" alt="">
-                            </div>
-                            <div class="art-profile">
-                                <img src="./assets/Art-card-img4.png" alt="">
-                            </div>
-                            <div class="artName">
-                                <h3 class="artCard-title">
-                                    Florence Pugh
-                                </h3>
-                                <p class="artTitle">
-                                    Digital Artist
-                                </p>
-                            </div>
-                            <div class="following">
-                                <span class="flw-hdr">
-                                    1m
-                                    <span class="flwName">
-                                        Followers
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    200
-                                    <span class="flwName">
-                                        Posts
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    55
-                                    <span class="flwName">
-                                        Following
-                                    </span>
-                                </span>
-                            </div>
-                            <button class="artCard-btn" data-bs-target="Followed">
-                                Follow
-                            </button>
-                        </div>
-                        <div class="swiper-slide art-card">
-
-                            <div class="artCard-img">
-                                <img src="./assets/Art-card-bg1.png" alt="">
-                            </div>
-                            <div class="art-profile">
-                                <img src="./assets/Art-card-img1.png" alt="">
-                            </div>
-                            <div class="artName">
-                                <h3 class="artCard-title">
-                                    Jimmy Paige
-                                </h3>
-                                <p class="artTitle">
-                                    3D illustrator
-                                </p>
-                            </div>
-                            <div class="following">
-                                <span class="flw-hdr">
-                                    80k
-                                    <span class="flwName">
-                                        Followers
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    32
-                                    <span class="flwName">
-                                        Posts
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    32
-                                    <span class="flwName">
-                                        Following
-                                    </span>
-                                </span>
-                            </div>
-                            <button class="artCard-btn" data-bs-target="Followed">
-                                Follow
-                            </button>
-                        </div>
-                        <div class="swiper-slide art-card">
-
-                            <div class="artCard-img">
-                                <img src="./assets/Art-card-bg2.png" alt="">
-                            </div>
-                            <div class="art-profile">
-                                <img src="./assets/Art-card-img2.png" alt="">
-                            </div>
-                            <div class="artName">
-                                <h3 class="artCard-title">
-                                    Kurt Cobain
-                                </h3>
-                                <p class="artTitle">
-                                    Artist
-                                </p>
-                            </div>
-                            <div class="following">
-                                <span class="flw-hdr">
-                                    200K
-                                    <span class="flwName">
-                                        Followers
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    50
-                                    <span class="flwName">
-                                        Posts
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    90
-                                    <span class="flwName">
-                                        Following
-                                    </span>
-                                </span>
-                            </div>
-                            <button class="artCard-btn" data-bs-target="Followed">
-                                Follow
-                            </button>
-                        </div>
-                        <div class="swiper-slide art-card">
-
-                            <div class="artCard-img">
-                                <img src="./assets/Art-card-bg3.png" alt="">
-                            </div>
-                            <div class="art-profile">
-                                <img src="./assets/Art-card-img3.png" alt="">
-                            </div>
-                            <div class="artName">
-                                <h3 class="artCard-title">
-                                    Kevin Hart
-                                </h3>
-                                <p class="artTitle">
-                                    Doodle Artist
-                                </p>
-                            </div>
-                            <div class="following">
-                                <span class="flw-hdr">
-                                    120k
-                                    <span class="flwName">
-                                        Followers
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    87
-                                    <span class="flwName">
-                                        Posts
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    25
-                                    <span class="flwName">
-                                        Following
-                                    </span>
-                                </span>
-                            </div>
-                            <button class="artCard-btn" data-bs-target="Followed">
-                                Follow
-                            </button>
-                        </div>
-                        <div class="swiper-slide art-card">
-
-                            <div class="artCard-img">
-                                <img src="./assets/Art-card-bg4.png" alt="">
-                            </div>
-                            <div class="art-profile">
-                                <img src="./assets/Art-card-img4.png" alt="">
-                            </div>
-                            <div class="artName">
-                                <h3 class="artCard-title">
-                                    Florence Pugh
-                                </h3>
-                                <p class="artTitle">
-                                    Digital Artist
-                                </p>
-                            </div>
-                            <div class="following">
-                                <span class="flw-hdr">
-                                    1m
-                                    <span class="flwName">
-                                        Followers
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    200
-                                    <span class="flwName">
-                                        Posts
-                                    </span>
-                                </span>
-                                <span class="flw-hdr">
-                                    55
-                                    <span class="flwName">
-                                        Following
-                                    </span>
-                                </span>
-                            </div>
-                            <button class="artCard-btn" data-bs-target="Followed">
-                                Follow
-                            </button>
-                        </div>
-
-                    </div>
-                    <div class="swiper-pagination"></div>
-                </div>
-                <div class="news">
-                    <div class="news-cntn">
-                        <h2 class="title-4">Subscribe Our Newsletters</h2>
-                        <p class="news-para">
-                            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
-                            ut
-                            labore et dolore magna aliqua
-                        </p>
-                    </div>
-                    <div class="news-img">
-                        <img src="./assets/Form-img.png" alt="">
                     </div>
                 </div>
             </div>
-        </section>
-    </main>
+        </footer>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
 
 
-    <!-- GSAP JS -->
-     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <!-- Bootstrap JS -->
