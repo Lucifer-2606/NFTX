@@ -9,34 +9,64 @@ window.onload = function () {
     setTimeout(() => {
       loader.classList.add("onload-hidden");
       content.classList.remove("onload-hidden");
+
+      // ✅ Start counters AFTER loader hides
+      startCounters();
     }, 500);
-  }, 2000);
+  }, 1000);
 };
 
 document.addEventListener("DOMContentLoaded", () => {
-  const counters = document.querySelectorAll(".count");
-  const speed = 90; // smaller = faster
+  // ✅ Counter Function (called after loader)
+  function startCounters() {
+    const counters = document.querySelectorAll(".count");
+    const totalDuration = 3000; // total time for animation (2s)
+    const easeOutQuad = (t) => t * (2 - t);
 
-  window.addEventListener("load", () => {
+    // ✅ Reset all counters to 0 at start
     counters.forEach((counter) => {
-      const updateCount = () => {
-        const target = +counter.getAttribute("data-target");
-        const count = +counter.innerText.replace(/\D/g, "");
+      counter.innerText = "0 +";
+    });
 
-        const increment = target / speed;
+    // Start counting animation
+    counters.forEach((counter) => {
+      const target = Number(counter.getAttribute("data-target")) || 0;
+      let startTime = null;
 
-        if (count < target) {
-          counter.innerText =
-            Math.ceil(count + increment).toLocaleString() + "+";
-          setTimeout(updateCount, 20);
+      const updateCount = (timestamp) => {
+        if (!startTime) startTime = timestamp;
+        const progress = Math.min((timestamp - startTime) / totalDuration, 1);
+
+        const easedProgress = easeOutQuad(progress);
+        const current = Math.floor(target * easedProgress);
+
+        // Animate number normally
+        if (progress < 1) {
+          counter.innerText = current.toLocaleString() + " +";
+          requestAnimationFrame(updateCount);
         } else {
-          counter.innerText = target.toLocaleString() + "+";
+          // After reaching target, format final value (K / L)
+          counter.innerText = formatNumber(target) + " +";
         }
       };
 
-      updateCount();
+      requestAnimationFrame(updateCount);
     });
-  });
+  }
+
+  // ✅ Format numbers for thousands (K) and lakhs (L)
+  function formatNumber(num) {
+    if (num >= 100000) {
+      return Math.floor(num / 100000) + "L";
+    } else if (num >= 1000) {
+      return Math.floor(num / 1000) + "K";
+    } else {
+      return num.toString();
+    }
+  }
+
+  // Make function available globally for the loader callback
+  window.startCounters = startCounters;
   // Swiper 1st Card
 
   let swiper = new Swiper(".swiper1", {
